@@ -7,11 +7,32 @@ import type { BuyerIntent, BuyerPreorder, MealPlanDay, ProposeMealPlanResponse }
 import { IntentView } from '../../components/IntentView';
 import { useToast } from '../../components/Toast';
 import { UtteranceInput } from '../../components/UtteranceInput';
-import { Alert, Badge, Button, Card, Checkbox, ErrorBox, Field, Money, PageTitle, Spinner, inputCls } from '../../components/ui';
+import { Alert, Badge, Button, Card, Checkbox, Details, Empty, ErrorBox, Field, Money, PageTitle, PhaseHint, Spinner, inputCls } from '../../components/ui';
+import { useClock } from '../../hooks/clock';
+import { opensAt, phaseIn } from '../../lib/clock';
 import { formatDate, formatMoney, formatSimTime, parseMoneyInput } from '../../lib/format';
+import { SameDaySection } from './SameDayPage';
 
-/** UC-B01 (lunch plan by one sentence) + UC-B02 (change / cancel before the lock). */
-export function MealPlanPage() {
+/** Buyer "Bữa trưa": same-day order (when open) + multi-day lunch plan (UC-B01) + upcoming pre-orders (UC-B02). */
+export function LunchPage() {
+  const { clock } = useClock();
+  const sameDayOpen = phaseIn(clock.phase, ['P2', 'P3']);
+  return (
+    <div className="space-y-4">
+      <PageTitle title="Bữa trưa" description="Đặt trước để quán nấu vừa đủ." />
+      {sameDayOpen && <SameDaySection />}
+      <MealPlanSection primary={!sameDayOpen} />
+      {!sameDayOpen && (
+        <PhaseHint>
+          Đặt trong ngày: {phaseIn(clock.phase, ['P0', 'P1']) ? opensAt('P2').toLowerCase() : 'đã đóng lúc 10:00'}
+        </PhaseHint>
+      )}
+      <UpcomingPreorders />
+    </div>
+  );
+}
+
+function MealPlanSection({ primary }: { primary: boolean }) {
   const toast = useToast();
   const [text, setText] = useState('');
   const [result, setResult] = useState<ProposeMealPlanResponse | null>(null);
@@ -27,57 +48,53 @@ export function MealPlanPage() {
     mutationFn: (proposalId: string) => api.confirmMealPlan(proposalId),
     onSuccess: (r) => {
       setResult(null);
-      toast.show({ tone: 'success', title: `Đã đặt gói ${r.preorders.length} bữa trưa · ${formatMoney(r.total_vnd)} (thanh toán mô phỏng)` });
+      toast.show({ tone: 'success', title: `Đã đặt ${r.preorders.length} bữa trưa · ${formatMoney(r.total_vnd)}` });
     },
   });
   const emptyDetails = isApiError(propose.error) && propose.error.code === 'EMPTY_PLAN' ? propose.error.details : null;
 
   return (
-    <div className="space-y-4">
-      <PageTitle
-        title="Gói bữa trưa"
-        description="Nói một câu: ngân sách mỗi bữa, khẩu vị, ràng buộc. AI lập gói tối đa 5 ngày làm việc, mỗi ngày kèm lý do. Suất ngày T khóa lúc 19:00 hôm trước."
+    <Card title="Gói bữa trưa cả tuần" subtitle="Tối đa 5 ngày · mỗi ngày khóa lúc 19:00 hôm trước">
+      <UtteranceInput
+        label="Bạn muốn ăn trưa thế nào?"
+        placeholder="35k một bữa, không cay, đừng lặp món"
+        examples={['Tuần này ăn trưa khoảng 35k một bữa, không cay, đừng lặp món, gần cổng B', 'Ăn chay 40k mỗi bữa, thứ 5 và thứ 6']}
+        submitLabel="Lập gói"
+        submitVariant={primary ? 'primary' : 'secondary'}
+        loading={propose.isPending}
+        onSubmit={(t) => {
+          setText(t);
+          propose.mutate({ text: t });
+        }}
       />
-      <Card>
-        <UtteranceInput
-          label="Bạn muốn ăn trưa thế nào?"
-          placeholder="Ví dụ: Tuần này ăn trưa khoảng 35k một bữa, không cay, đừng lặp món, gần cổng B"
-          examples={['Tuần này ăn trưa khoảng 35k một bữa, không cay, đừng lặp món, gần cổng B', 'Ăn chay 40k mỗi bữa, thứ 5 và thứ 6']}
-          submitLabel="Lập gói"
-          loading={propose.isPending}
-          onSubmit={(t) => {
-            setText(t);
-            propose.mutate({ text: t });
-          }}
-        />
-      </Card>
-      {propose.error && !emptyDetails && <ErrorBox error={propose.error} />}
+      {propose.error && !emptyDetails && (
+        <div className="mt-3">
+          <ErrorBox error={propose.error} />
+        </div>
+      )}
       {emptyDetails && (
-        <Card title="Không lập được gói">
+        <div className="mt-4 space-y-2">
           {emptyDetails.intent && (
             <IntentView env={{ intent: emptyDetails.intent, needs_clarification: false, clarification_question: null, fallback_used: false, ai_run_id: null, notes: [] }} />
           )}
-          <Alert tone="warn" className="mt-2">
+          <Alert tone="warn" title="Không lập được gói">
             {propose.error instanceof Error ? propose.error.message : ''}
           </Alert>
           {emptyDetails.days && <DayList days={emptyDetails.days} />}
-        </Card>
+        </div>
       )}
       {result && (
-        <Card title="Đề xuất của AI">
+        <div className="mt-4 space-y-3 border-t border-ink-line pt-4">
           <IntentView env={result} />
           <IntentEditor key={resultNo} intent={result.intent} loading={propose.isPending} onApply={(intent) => propose.mutate({ text, intent })} />
           {result.proposal && (
-            <div className="mt-4 space-y-3">
+            <>
               {result.proposal.relaxations.map((r) => (
                 <Alert key={r} tone="info">
                   {r}
                 </Alert>
               ))}
               <DayList days={result.proposal.days} />
-              <p className="text-right text-sm">
-                Tổng: <Money vnd={result.proposal.total_vnd} className="text-base font-bold" />
-              </p>
               {confirm.error && <ErrorBox error={confirm.error} title={hasCode(confirm.error, 'PROPOSAL_CONFLICT') ? 'Gói không còn đặt được nguyên vẹn' : undefined} />}
               {hasCode(confirm.error, 'PROPOSAL_CONFLICT', 'PROPOSAL_EXPIRED') && (
                 <Button variant="secondary" onClick={() => propose.mutate({ text, intent: result.intent })} loading={propose.isPending}>
@@ -92,15 +109,14 @@ export function MealPlanPage() {
                 onClick={() => result.proposal && confirm.mutate(result.proposal.proposal_id)}
                 icon={<CalendarCheck className="h-4 w-4" aria-hidden />}
               >
-                Xác nhận gói · {formatMoney(result.proposal.total_vnd)} (thanh toán mô phỏng)
+                Đặt gói · {formatMoney(result.proposal.total_vnd)}
               </Button>
-              <p className="text-xs text-ink-mute">Tất cả hoặc không: nếu một ngày đã đổi giá, hết suất hoặc qua giờ khóa, không có gì được ghi.</p>
-            </div>
+              <p className="text-center text-xs text-ink-mute">Thanh toán mô phỏng · đặt cả gói hoặc không ngày nào</p>
+            </>
           )}
-        </Card>
+        </div>
       )}
-      <MyPlanPreorders />
-    </div>
+    </Card>
   );
 }
 
@@ -128,11 +144,13 @@ function DayList({ days }: { days: MealPlanDay[] }) {
             )}
           </div>
           {d.reasons.length > 0 && (
-            <ul className="mt-1 list-disc pl-5 text-xs text-ink-mute">
-              {d.reasons.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
+            <Details summary="Vì sao?" className="mt-2">
+              <ul className="list-disc pl-5 text-xs text-ink-mute">
+                {d.reasons.map((r) => (
+                  <li key={r}>{r}</li>
+                ))}
+              </ul>
+            </Details>
           )}
           {d.empty_reason && <p className="mt-1 text-xs text-warn-700">{d.empty_reason}</p>}
         </li>
@@ -151,7 +169,7 @@ function IntentEditor({ intent, loading, onApply }: { intent: BuyerIntent; loadi
   const parsed = parseMoneyInput(budget);
   if (!open) {
     return (
-      <Button size="sm" variant="ghost" className="mt-2" onClick={() => setOpen(true)}>
+      <Button size="sm" variant="ghost" className="-ml-2" onClick={() => setOpen(true)}>
         Sửa yêu cầu
       </Button>
     );
@@ -180,21 +198,23 @@ function IntentEditor({ intent, loading, onApply }: { intent: BuyerIntent; loadi
           })
         }
       >
-        Đề xuất lại với yêu cầu đã sửa
+        Đề xuất lại
       </Button>
     </div>
   );
 }
 
-function MyPlanPreorders() {
+function UpcomingPreorders() {
   const q = useQuery({ queryKey: qk.orders, queryFn: ({ signal }) => api.orders(signal) });
-  const list = (q.data?.preorders ?? []).filter((p) => p.source === 'meal_plan' && p.status !== 'cancelled');
+  const list = (q.data?.preorders ?? [])
+    .filter((p) => p.status === 'held' || p.status === 'locked')
+    .sort((a, b) => a.service_date.localeCompare(b.service_date));
   return (
-    <Card title="Suất trong gói của bạn" subtitle="Đổi món hoặc hủy được trước 19:00 ngày hôm trước.">
+    <Card title="Suất sắp tới">
       {q.isPending && <Spinner />}
       {q.error && <ErrorBox error={q.error} onRetry={() => void q.refetch()} />}
-      {q.data && list.length === 0 && <p className="text-sm text-ink-mute">Chưa có suất nào.</p>}
-      <ul className="space-y-2">
+      {q.data && list.length === 0 && <Empty>Chưa có suất nào.</Empty>}
+      <ul className="divide-y divide-ink-line">
         {list.map((p) => (
           <PlanPreorderRow key={p.preorder_id} p={p} />
         ))}
@@ -216,28 +236,28 @@ function PlanPreorderRow({ p }: { p: BuyerPreorder }) {
     },
   });
   return (
-    <li className="rounded-xl border border-ink-line p-3 text-sm">
+    <li className="py-2.5 text-sm">
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
-          <p className="text-xs font-semibold uppercase text-brand-700">{formatDate(p.service_date)}</p>
+          <p className="text-xs font-semibold text-brand-700">{formatDate(p.service_date)}</p>
           <p className="font-medium">
             {p.item_name} <span className="font-normal text-ink-mute">· {p.merchant_name}</span>
           </p>
-          <p className="text-xs text-ink-mute">{p.can_modify ? `Khóa lúc ${formatSimTime(p.lock_at)}` : 'Đã khóa'}</p>
+          {p.can_modify && <p className="text-xs text-ink-mute">sửa được đến {formatSimTime(p.lock_at)}</p>}
         </div>
         <div className="shrink-0 text-right">
           <Money vnd={p.unit_price_vnd} className="font-semibold" />
           <div>
-            <Badge tone={p.status === 'held' ? 'info' : 'neutral'}>{p.status === 'held' ? 'đang giữ' : p.status === 'locked' ? 'đã khóa' : p.status}</Badge>
+            <Badge tone={p.can_modify ? 'info' : 'neutral'}>{p.status === 'locked' ? 'đã khóa' : p.status === 'held' ? 'đang giữ' : p.status}</Badge>
           </div>
         </div>
       </div>
       {p.can_modify && (
-        <div className="mt-2 flex flex-wrap gap-2">
-          <Button size="sm" variant="secondary" onClick={() => setShowAlt((v) => !v)}>
+        <div className="mt-1 flex flex-wrap gap-1">
+          <Button size="sm" variant="ghost" className="-ml-2" aria-expanded={showAlt} onClick={() => setShowAlt((v) => !v)}>
             Đổi món
           </Button>
-          <Button size="sm" variant="danger" loading={cancel.isPending} onClick={() => cancel.mutate()}>
+          <Button size="sm" variant="ghostDanger" loading={cancel.isPending} onClick={() => cancel.mutate()}>
             Hủy suất
           </Button>
         </div>
@@ -250,7 +270,7 @@ function PlanPreorderRow({ p }: { p: BuyerPreorder }) {
           {alt.error && <ErrorBox error={alt.error} />}
           {alt.data && (
             <ul className="divide-y divide-ink-line rounded-xl border border-ink-line">
-              {alt.data.alternatives.length === 0 && <li className="px-3 py-2 text-ink-mute">Không còn món khác nhận đặt ngày này.</li>}
+              {alt.data.alternatives.length === 0 && <li className="px-3 py-2 text-ink-mute">Không còn món khác ngày này.</li>}
               {alt.data.alternatives.map((a) => (
                 <li key={a.item_id} className="flex items-center justify-between gap-2 px-3 py-2">
                   <span className="min-w-0">

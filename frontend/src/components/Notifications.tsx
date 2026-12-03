@@ -55,9 +55,9 @@ export function NotificationsButton() {
           </span>
         )}
       </button>
-      <Modal open={open} onClose={() => setOpen(false)} title="Thông báo" description="Việc hệ thống tự chạy theo đồng hồ mô phỏng (gần nhất trước).">
+      <Modal open={open} onClose={() => setOpen(false)} title="Thông báo" description="Việc hệ thống tự chạy, mới nhất trước.">
         {list.length === 0 ? (
-          <Empty>Chưa có thông báo. Bấm “Sang giai đoạn tiếp” để đồng hồ chạy.</Empty>
+          <Empty>Chưa có thông báo. Bấm “Tiếp tục” để đồng hồ chạy.</Empty>
         ) : (
           <ol className="space-y-2">
             {list.map((n) => (

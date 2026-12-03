@@ -3,7 +3,8 @@ import { useState } from 'react';
 import { api, qk } from '../../api/endpoints';
 import type { MerchantItem } from '../../api/types';
 import { useToast } from '../../components/Toast';
-import { Badge, Button, Card, Checkbox, ErrorBox, Field, IntInput, PageTitle, PhaseNotice, Spinner } from '../../components/ui';
+import { ChevronLeft } from 'lucide-react';
+import { Badge, Button, Card, Checkbox, ErrorBox, Field, IntInput, LinkButton, PageTitle, PhaseHint, Spinner } from '../../components/ui';
 import { useClock } from '../../hooks/clock';
 import { formatMoney } from '../../lib/format';
 
@@ -21,16 +22,19 @@ export function ItemSettingsPage() {
 
   return (
     <div className="space-y-4">
-      <PageTitle title="Cài đặt món & giá" description="Giá niêm yết p, giá đặt trước p_pre, giá sàn giờ vàng f, sức chứa đặt trước mỗi ngày." />
-      {!editable && <PhaseNotice>Chỉ sửa được ở P0 (trước khi dự báo và nhu cầu nguyên liệu được tính lúc 19:00). Đang ở {clock.phase}: chỉ xem.</PhaseNotice>}
+      <LinkButton to="/app/quan" variant="ghost" className="-ml-2" icon={<ChevronLeft className="h-4 w-4" aria-hidden />}>
+        Hôm nay
+      </LinkButton>
+      <PageTitle title="Giá & sức chứa món" />
+      {!editable && <PhaseHint>Chỉ sửa trước 19:00 Thứ Tư — giờ chỉ xem.</PhaseHint>}
       {items.isPending && <Spinner />}
       {items.error && <ErrorBox error={items.error} onRetry={() => void items.refetch()} />}
       {items.data && (
         <>
-          <p className="text-sm text-ink-mute">
-            Sức nấu tối đa: <strong className="text-ink">{items.data.daily_cook_capacity} suất/ngày</strong>. Tổng sức chứa đặt trước:{' '}
-            <strong className="text-ink">{items.data.items.reduce((s, i) => s + i.preorder_capacity, 0)} suất</strong>.
-          </p>
+          <div className="flex flex-wrap gap-1.5">
+            <Badge tone="brand">Sức nấu {items.data.daily_cook_capacity} suất/ngày</Badge>
+            <Badge>Đặt trước tối đa {items.data.items.reduce((s, i) => s + i.preorder_capacity, 0)} suất</Badge>
+          </div>
           {items.data.items.map((it) => (
             <ItemForm key={`${it.item_id}:${it.list_price_vnd}:${it.preorder_price_vnd}:${it.floor_price_vnd}:${it.preorder_capacity}:${String(it.golden_hour_enabled)}`} item={it} editable={editable} />
           ))}
@@ -45,7 +49,7 @@ export function ItemSettingsPage() {
             disabled={!editable || saveMerchant.isPending}
             checked={settings.data.auto_standalone_if_unconfirmed}
             onChange={(v) => saveMerchant.mutate(v)}
-            label="Tự mua riêng theo đề xuất nếu đến 20:00 tôi chưa chọn (mặc định tắt: hệ thống không tự đặt hàng thay quán, chỉ gửi danh sách đi chợ)."
+            label="Tự mua riêng theo đề xuất nếu đến 20:00 tôi chưa chọn"
           />
         )}
         {saveMerchant.error && <div className="mt-2"><ErrorBox error={saveMerchant.error} /></div>}
@@ -89,25 +93,24 @@ function ItemForm({ item, editable }: { item: MerchantItem; editable: boolean })
   return (
     <Card
       title={item.name}
-      subtitle={item.description}
-      actions={item.golden_hour_eligible ? <Badge tone="ok">đủ điều kiện giờ vàng</Badge> : <Badge>không mở giờ vàng</Badge>}
+      actions={item.golden_hour_eligible ? <Badge tone="ok">có giờ vàng</Badge> : <Badge>không giờ vàng</Badge>}
     >
       <div className="grid grid-cols-2 gap-3">
-        <Field htmlFor={`${id}-p`} label="Giá niêm yết (đ)" error={editable ? errP : null} hint={p !== null ? formatMoney(p) : undefined}>
+        <Field htmlFor={`${id}-p`} label="Giá niêm yết" error={editable ? errP : null} hint={p !== null ? formatMoney(p) : undefined}>
           <IntInput id={`${id}-p`} value={p} onChange={setP} min={1} disabled={!editable} invalid={editable && !!errP} />
         </Field>
-        <Field htmlFor={`${id}-pre`} label="Giá đặt trước (đ)" error={editable ? errPre : null} hint={pPre !== null ? formatMoney(pPre) : undefined}>
+        <Field htmlFor={`${id}-pre`} label="Giá đặt trước" error={editable ? errPre : null} hint={pPre !== null ? formatMoney(pPre) : undefined}>
           <IntInput id={`${id}-pre`} value={pPre} onChange={setPPre} min={1} disabled={!editable} invalid={editable && !!errPre} />
         </Field>
-        <Field htmlFor={`${id}-f`} label="Giá sàn giờ vàng (đ)" error={editable ? errF : null} hint={f !== null ? formatMoney(f) : undefined}>
+        <Field htmlFor={`${id}-f`} label="Giá sàn giờ vàng" error={editable ? errF : null} hint={f !== null ? formatMoney(f) : undefined}>
           <IntInput id={`${id}-f`} value={f} onChange={setF} min={1} disabled={!editable} invalid={editable && !!errF} />
         </Field>
-        <Field htmlFor={`${id}-cap`} label="Sức chứa đặt trước/ngày" error={editable ? errCap : null} hint={`Đã nhận: ${item.preorders_received} suất`}>
+        <Field htmlFor={`${id}-cap`} label="Đặt trước/ngày" error={editable ? errCap : null} hint={`đã nhận ${item.preorders_received}`}>
           <IntInput id={`${id}-cap`} value={cap} onChange={setCap} min={item.preorders_received} disabled={!editable} invalid={editable && !!errCap} />
         </Field>
       </div>
       <div className="mt-3">
-        <Checkbox id={`${id}-gh`} checked={gh} onChange={setGh} disabled={!editable} label="Cho phép mở giờ vàng cho món này" />
+        <Checkbox id={`${id}-gh`} checked={gh} onChange={setGh} disabled={!editable} label="Cho phép giờ vàng" />
       </div>
       {save.error && <div className="mt-2"><ErrorBox error={save.error} /></div>}
       {editable && (
@@ -117,7 +120,7 @@ function ItemForm({ item, editable }: { item: MerchantItem; editable: boolean })
           </Button>
         </div>
       )}
-      <p className="mt-2 text-xs text-ink-mute">Đổi giá không ảnh hưởng suất đã đặt (giữ giá lúc đặt). Thời hạn giữ món do hệ thống quy định theo loại món.</p>
+      <p className="mt-2 text-xs text-ink-mute">Suất đã đặt giữ giá cũ.</p>
     </Card>
   );
 }

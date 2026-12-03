@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { decisionStopsBetween, nextTarget, positionOf, targetsAfter } from './clock';
+import { decisionStopsBetween, nextTarget, opensAt, positionOf, targetLabel, targetsAfter } from './clock';
 
 describe('simulated clock helpers', () => {
   it('walks P0 → P8 with three hour steps inside P7', () => {
@@ -18,5 +18,11 @@ describe('simulated clock helpers', () => {
     expect(decisionStopsBetween('P0', null, 'P8')).toEqual(['P1', 'P4', 'P6']);
     expect(decisionStopsBetween('P4', null, 'P5')).toEqual(['P4']);
     expect(decisionStopsBetween('P2', null, 'P3')).toEqual([]);
+  });
+  it('labels targets by time and plain names, without phase letters', () => {
+    expect(targetLabel('P6')).toBe('Kiểm kho · 16:00');
+    expect(targetLabel('P7b')).toBe('Giờ vàng 19:00');
+    expect(opensAt('P6')).toBe('Mở lúc 16:00 Thứ Năm');
+    expect(opensAt('P1')).toBe('Mở lúc 19:00');
   });
 });

@@ -33,7 +33,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
   return (
     <ToastContext.Provider value={api}>
       {children}
-      <div aria-live="polite" className="pointer-events-none fixed inset-x-0 bottom-3 z-[60] flex flex-col items-center gap-2 px-4">
+      <div aria-live="polite" className="pointer-events-none fixed inset-x-0 bottom-20 z-[60] sm:bottom-3 flex flex-col items-center gap-2 px-4">
         {items.map((t) => (
           <div
             key={t.id}
@@ -48,7 +48,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
               <p className="font-medium text-ink">{t.title}</p>
               {t.lines && t.lines.length > 0 && (
                 <ul className="mt-1 list-disc space-y-0.5 pl-4 text-ink-mute">
-                  {t.lines.slice(0, 8).map((l, i) => (
+                  {t.lines.slice(0, 3).map((l, i) => (
                     <li key={i}>{l}</li>
                   ))}
                 </ul>

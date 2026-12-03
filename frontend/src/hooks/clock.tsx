@@ -1,7 +1,7 @@
 /**
  * Simulated clock state shared by every screen (§2.2, §9.1, §11):
  * - polls GET /clock every 5 s; when `version` or `epoch` changes every other query is invalidated;
- * - "Sang giai đoạn tiếp" / "Tua nhanh" call POST /clock/advance with from_phase/from_step;
+ * - "Tiếp tục" / "Tua nhanh" call POST /clock/advance with from_phase/from_step;
  * - a stop for a decision (status "stopped" or pending_decision on GET /clock) opens the decision dialog,
  *   restorable after reload because it is derived from GET /clock; after the decision the UI re-sends the
  *   advance with the original target.
@@ -55,7 +55,7 @@ interface ClockContextValue {
   advanceError: unknown;
   /** Target remembered from a fast-forward interrupted by a decision stop. */
   resumeTarget: AdvanceTarget | null;
-  /** "Sang giai đoạn tiếp": asks first when a decision is pending (§2.2 rule 3). */
+  /** "Tiếp tục": asks first when a decision is pending (§2.2 rule 3). */
   advanceNext: () => Promise<void>;
   advanceTo: (target: AdvanceTarget, approvals?: Approvals) => Promise<void>;
   /** Called after the judge decided in the dialog: continue to the remembered target, if any. */
@@ -136,7 +136,7 @@ export function ClockProvider({ clock, children }: { clock: ClockResponse; child
           setDismissed(null);
           toast.show({
             tone: 'info',
-            title: `Đồng hồ dừng ở ${res.stopped_at ?? res.phase} · ${phaseInfo(res.stopped_at ?? res.phase).title}: quán của bạn cần quyết định`,
+            title: `Dừng ở ${phaseInfo(res.stopped_at ?? res.phase).title}: cần bạn quyết định`,
             lines: res.jobs_run.map((j) => j.summary),
           });
         } else {

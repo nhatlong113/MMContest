@@ -15,6 +15,7 @@ export function UtteranceInput({
   placeholder,
   examples = [],
   submitLabel = 'Gửi',
+  submitVariant = 'primary',
   loading,
   disabled,
   disabledReason,
@@ -25,6 +26,7 @@ export function UtteranceInput({
   placeholder: string;
   examples?: string[];
   submitLabel?: string;
+  submitVariant?: 'primary' | 'secondary';
   loading?: boolean;
   disabled?: boolean;
   disabledReason?: string;
@@ -114,9 +116,7 @@ export function UtteranceInput({
         )}
       </div>
       <p id={hintId} className="text-xs text-ink-mute">
-        {disabled && disabledReason
-          ? disabledReason
-          : `Gõ câu nói như khi nói chuyện (giọng nói được mô phỏng bằng chữ${canSpeak ? '; có thể bấm micro' : ''}).`}
+        {disabled && disabledReason ? disabledReason : `Gõ như khi nói${canSpeak ? ' hoặc bấm micro' : ''} (mô phỏng giọng nói).`}
       </p>
       {micError && (
         <p className="text-xs text-warn-700" role="status">
@@ -133,13 +133,13 @@ export function UtteranceInput({
               onClick={() => setText(ex)}
               className="rounded-full border border-brand-200 bg-brand-50 px-2.5 py-1 text-left text-xs text-brand-700 hover:bg-brand-100 disabled:opacity-50"
             >
-              “{ex}”
+              {ex}
             </button>
           ))}
         </div>
       )}
       <div className="flex justify-end">
-        <Button type="submit" loading={loading} disabled={disabled || !trimmed} icon={<Send className="h-4 w-4" aria-hidden />}>
+        <Button type="submit" variant={submitVariant} loading={loading} disabled={disabled || !trimmed} icon={<Send className="h-4 w-4" aria-hidden />}>
           {submitLabel}
         </Button>
       </div>

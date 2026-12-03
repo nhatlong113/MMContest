@@ -5,56 +5,67 @@ import { api, qk } from '../../api/endpoints';
 import type { GhOffer, GhRecItem, GhRecommendation } from '../../api/types';
 import { StockCount } from '../../components/StockCount';
 import { useToast } from '../../components/Toast';
+import { PickupWidget } from '../../components/PickupWidget';
 import {
-  Alert,
   Badge,
   Button,
   Card,
   Checkbox,
+  Details,
+  Empty,
   ErrorBox,
-  Explanations,
   IntInput,
   Money,
   PageTitle,
-  PhaseNotice,
+  PhaseHint,
   SimTag,
   Spinner,
   cx,
   inputCls,
 } from '../../components/ui';
 import { useClock } from '../../hooks/clock';
-import { phaseIn } from '../../lib/clock';
+import { opensAt, phaseIn } from '../../lib/clock';
 import { formatClockTime, formatMoney } from '../../lib/format';
 
-/** UC-M07 + UC-M08: afternoon count, golden-hour recommendations, publish / decline / cancel, offers. */
+/** UC-M07 + UC-M08: afternoon count, golden-hour recommendations and publishing (P6), pickup + offers (P7), offers (P8). */
 export function GoldenHourPage() {
   const { clock } = useClock();
   const p6 = clock.phase === 'P6';
   return (
     <div className="space-y-4">
-      <PageTitle
-        title="Giờ vàng"
-        description="A · Giờ vàng chỉ bán suất mẻ chiều (nấu 16:00) còn dư theo dự báo, từ 18:00, giá 80/70/60% giá niêm yết và không thấp hơn giá sàn."
-      />
-      {!phaseIn(clock.phase, ['P6', 'P7', 'P8']) && <PhaseNotice>Mở lúc P6 · 16:00 (Thứ Năm): quán báo số suất mẻ chiều, AI đề xuất giờ vàng.</PhaseNotice>}
+      <PageTitle title="Giờ vàng" description="Bán suất mẻ chiều còn dư, giảm giá từ 18:00." />
+      {!phaseIn(clock.phase, ['P6', 'P7', 'P8']) && <PhaseHint>{opensAt('P6')}</PhaseHint>}
       {p6 && <CountSection />}
       {p6 && <RecommendationsSection />}
-      {phaseIn(clock.phase, ['P6', 'P7', 'P8']) && <OffersSection />}
+      {clock.phase === 'P7' && <PickupWidget title="Lấy món · giờ vàng" tone="brand" />}
+      {phaseIn(clock.phase, ['P7', 'P8']) && <OffersSection />}
     </div>
   );
 }
 
 function CountSection() {
   const q = useQuery({ queryKey: qk.stockExpected, queryFn: ({ signal }) => api.stockExpected(signal) });
+  const data = q.data && !isNotAvailable(q.data) ? q.data : null;
+  const reported = data?.items.some((i) => i.reported_on_hand !== null) ?? false;
   return (
-    <Card title="Số suất mẻ chiều đang có" subtitle="Mẻ trưa đã hết thời hạn giữ lúc 16:00. Báo số đang có tại quán (gồm cả suất đã đăng giờ vàng chưa lấy).">
+    <Details
+      summary={
+        <span className="flex items-center gap-2">
+          <span>Bước 1 · Đếm suất mẻ chiều</span>
+          {reported ? <Badge tone="ok">đã báo</Badge> : <Badge>tùy chọn</Badge>}
+        </span>
+      }
+    >
       {q.isPending && <Spinner />}
       {q.error && <ErrorBox error={q.error} onRetry={() => void q.refetch()} />}
-      {q.data && isNotAvailable(q.data) && <PhaseNotice>Số dự kiến chưa có.</PhaseNotice>}
-      {q.data && !isNotAvailable(q.data) && (
-        <StockCount key={q.data.items.map((i) => `${i.item_id}:${i.expected_on_hand}:${i.reported_on_hand ?? ''}`).join('|')} context="afternoon_16h" data={q.data} />
+      {q.data && isNotAvailable(q.data) && <PhaseHint>Chưa có số dự kiến.</PhaseHint>}
+      {data && (
+        <>
+          <p className="mb-3 text-xs text-ink-mute">Báo số đang có tại quán; AI tính lại đề xuất.</p>
+          <StockCount key={data.items.map((i) => `${i.item_id}:${i.expected_on_hand}:${i.reported_on_hand ?? ''}`).join('|')} context="afternoon_16h" data={data} />
+        </>
       )}
-    </Card>
+    </Details>
   );
 }
 
@@ -63,11 +74,11 @@ function RecommendationsSection() {
   return (
     <section aria-labelledby="gh-recs" className="space-y-3">
       <h2 id="gh-recs" className="text-base font-semibold">
-        Đề xuất giờ vàng của AI
+        Bước 2 · Đăng giờ vàng
       </h2>
       {q.isPending && <Spinner />}
       {q.error && <ErrorBox error={q.error} onRetry={() => void q.refetch()} />}
-      {q.data && isNotAvailable(q.data) && <PhaseNotice>Đề xuất đang được tính…</PhaseNotice>}
+      {q.data && isNotAvailable(q.data) && <PhaseHint>Đang tính đề xuất…</PhaseHint>}
       {q.data && !isNotAvailable(q.data) && q.data.items.map((it) => <RecCard key={`${it.item_id}:${it.recommendation?.rec_id ?? ''}:${it.active_offer?.offer_id ?? ''}`} item={it} />)}
     </section>
   );
@@ -76,16 +87,20 @@ function RecommendationsSection() {
 function RecCard({ item }: { item: GhRecItem }) {
   if (!item.eligible) {
     return (
-      <Card as="article" tone="muted" title={item.name} actions={<Badge>không đủ điều kiện</Badge>}>
-        <p className="text-sm text-ink-mute">{item.ineligible_reason ?? 'Món không đủ điều kiện giờ vàng.'}</p>
-      </Card>
+      <div className="flex items-center justify-between gap-2 rounded-2xl border border-ink-line bg-ink-surface px-4 py-3 text-sm">
+        <span className="min-w-0">
+          <span className="block font-medium">{item.name}</span>
+          <span className="text-xs text-ink-mute">{item.ineligible_reason ?? 'Không đủ điều kiện giờ vàng.'}</span>
+        </span>
+        <Badge>không mở</Badge>
+      </div>
     );
   }
   if (item.active_offer) return <ActiveOfferCard item={item} offer={item.active_offer} />;
   if (!item.recommendation) {
     return (
       <Card as="article" title={item.name}>
-        <p className="text-sm text-ink-mute">Chưa có đề xuất cho món này.</p>
+        <p className="text-sm text-ink-mute">Chưa có đề xuất.</p>
       </Card>
     );
   }
@@ -103,47 +118,75 @@ function RecEditor({ item, rec }: { item: GhRecItem; rec: GhRecommendation }) {
   const [safety, setSafety] = useState(false);
   const publish = useMutation({
     mutationFn: () => api.publishOffer({ rec_id: rec.rec_id, qty_total: k ?? 0, price_vnd: price, safety_attested: safety }),
-    onSuccess: () => toast.show({ tone: 'success', title: `Đã đăng giờ vàng “${item.name}”: ${k} suất × ${formatMoney(price)} (mở 18:00)` }),
+    onSuccess: () => toast.show({ tone: 'success', title: `Đã đăng “${item.name}”: ${k} suất × ${formatMoney(price)}` }),
   });
   const decline = useMutation({
     mutationFn: () => api.declineRecommendation(rec.rec_id),
-    onSuccess: () => toast.show({ tone: 'info', title: `Không mở giờ vàng cho “${item.name}”` }),
+    onSuccess: () => toast.show({ tone: 'info', title: `Không mở giờ vàng “${item.name}”` }),
   });
   const R = rec.free_stock;
   const kBad = k === null || k < 1 || k > R;
   const rec0 = rec.recommended;
   const busy = publish.isPending || decline.isPending;
+  const custom = k !== rec0.k || price !== rec0.price_vnd;
 
   return (
     <Card
       as="article"
       title={item.name}
-      subtitle={
-        <>
-          Tồn tự do mẻ chiều: <strong className="text-ink">{R} suất</strong> · giá niêm yết <Money vnd={item.list_price_vnd} /> · giá sàn <Money vnd={item.floor_price_vnd} />
-          {item.window_end ? ` · khung 18:00–${formatClockTime(item.window_end)}` : ''}
-        </>
-      }
-      actions={
-        rec.decision === 'declined' ? <Badge>đã chọn không mở</Badge> : <Badge tone="warn">chờ quyết định</Badge>
-      }
+      subtitle={`còn ${R} suất mẻ chiều${item.window_end ? ` · bán 18:00–${formatClockTime(item.window_end)}` : ''}`}
+      actions={rec.decision === 'declined' ? <Badge>đã chọn không mở</Badge> : <Badge tone="warn">chờ bạn</Badge>}
     >
-      <p className="text-sm">
-        AI đề xuất: <strong>{optionLabel(rec0.k, rec0.price_vnd)}</strong>
-        {rec0.price_level ? <span className="text-ink-mute"> (mức {rec0.price_level.slice(1)}%)</span> : null}
-      </p>
+      <div className="flex flex-wrap items-baseline justify-between gap-2 rounded-xl bg-brand-50 px-3 py-2">
+        <span className="text-xs font-medium text-brand-700">{custom ? 'Bạn chọn' : 'AI đề xuất'}</span>
+        {k && !kBad ? (
+          <span className="text-right">
+            <strong className="text-lg tabular-nums">
+              {k} × {formatMoney(price)}
+            </strong>{' '}
+            <Money vnd={item.list_price_vnd} strike className="text-xs" />
+          </span>
+        ) : (
+          <strong className="text-lg">{rec0.k === 0 ? 'Không mở' : '—'}</strong>
+        )}
+      </div>
 
-      <div className="mt-3">
-        <p className="mb-1 text-xs text-ink-mute">
-          Các phương án (giá trị kỳ vọng trên 200 kịch bản) <SimTag />
+      <Details summary="Sửa số suất / giá · vì sao?" className="mt-3">
+        <div className="grid grid-cols-2 gap-3">
+          <div className="space-y-1">
+            <label htmlFor={`k-${item.item_id}`} className="block text-sm font-medium">
+              Số suất (1–{R})
+            </label>
+            <IntInput id={`k-${item.item_id}`} value={k} min={1} max={R} invalid={kBad && R > 0} onChange={setK} disabled={R === 0} />
+          </div>
+          <div className="space-y-1">
+            <label htmlFor={`price-${item.item_id}`} className="block text-sm font-medium">
+              Giá
+            </label>
+            <select id={`price-${item.item_id}`} className={inputCls} value={price} onChange={(e) => setPrice(Number(e.target.value))}>
+              {item.price_levels.map((l) => (
+                <option key={l.price_level} value={l.price_vnd}>
+                  {formatMoney(l.price_vnd)} ({l.price_level.slice(1)}%)
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+        <p className="mt-2 text-xs text-ink-mute">
+          Giá niêm yết <Money vnd={item.list_price_vnd} /> · giá sàn <Money vnd={item.floor_price_vnd} />
+        </p>
+        <p className="mb-1 mt-3 text-xs text-ink-mute">
+          So sánh phương án <SimTag />
         </p>
         <table className="w-full text-left text-xs">
           <thead className="text-ink-mute">
             <tr>
               <th scope="col" className="py-1 pr-2 font-medium">Phương án</th>
               <th scope="col" className="py-1 pr-2 text-right font-medium">Doanh thu</th>
-              <th scope="col" className="py-1 pr-2 text-right font-medium">Suất bỏ</th>
-              <th scope="col" className="py-1 text-right font-medium">Ăn mòn</th>
+              <th scope="col" className="py-1 pr-2 text-right font-medium">Bỏ</th>
+              <th scope="col" className="py-1 text-right font-medium" title="Khách lẽ ra mua giá gốc chuyển sang giờ vàng (giả định θ)">
+                Ăn mòn
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -167,7 +210,7 @@ function RecEditor({ item, rec }: { item: GhRecItem; rec: GhRecommendation }) {
                     ) : (
                       optionLabel(o.k, o.price_vnd)
                     )}
-                    {isRec && <span className="ml-1 font-semibold text-brand-700">· đề xuất</span>}
+                    {isRec && <span className="ml-1 font-semibold text-brand-700">· AI</span>}
                   </td>
                   <td className="py-1.5 pr-2 text-right tabular-nums">{formatMoney(o.exp_revenue_vnd)}</td>
                   <td className="py-1.5 pr-2 text-right tabular-nums">{o.exp_waste}</td>
@@ -177,49 +220,38 @@ function RecEditor({ item, rec }: { item: GhRecItem; rec: GhRecommendation }) {
             })}
           </tbody>
         </table>
-        <p className="mt-1 text-[11px] text-ink-mute">“Ăn mòn” = số khách lẽ ra mua giá gốc chuyển sang mua giờ vàng (giả định θ).</p>
-      </div>
-      <Explanations items={rec.explanations} />
-
-      <div className="mt-3 grid grid-cols-2 gap-3">
-        <div className="space-y-1">
-          <label htmlFor={`k-${item.item_id}`} className="block text-sm font-medium">
-            Số suất (1–{R})
-          </label>
-          <IntInput id={`k-${item.item_id}`} value={k} min={1} max={R} invalid={kBad && R > 0} onChange={setK} disabled={R === 0} />
-        </div>
-        <div className="space-y-1">
-          <label htmlFor={`price-${item.item_id}`} className="block text-sm font-medium">
-            Giá giờ vàng
-          </label>
-          <select id={`price-${item.item_id}`} className={inputCls} value={price} onChange={(e) => setPrice(Number(e.target.value))}>
-            {item.price_levels.map((l) => (
-              <option key={l.price_level} value={l.price_vnd}>
-                {formatMoney(l.price_vnd)} ({l.price_level.slice(1)}%)
-              </option>
+        <p className="mt-1 text-[11px] text-ink-mute">Ăn mòn = khách lẽ ra mua giá gốc chuyển sang giờ vàng (giả định θ).</p>
+        {rec.explanations.length > 0 && (
+          <ul className="mt-3 list-disc space-y-0.5 pl-5 text-sm text-ink-mute">
+            {rec.explanations.map((e) => (
+              <li key={e}>{e}</li>
             ))}
-          </select>
-        </div>
-      </div>
+          </ul>
+        )}
+      </Details>
+
       <div className="mt-3">
-        <Checkbox
-          id={`safety-${item.item_id}`}
-          checked={safety}
-          onChange={setSafety}
-          label="Tôi xác nhận món còn đảm bảo an toàn thực phẩm đến hết khung giờ vàng."
-        />
+        <Checkbox id={`safety-${item.item_id}`} checked={safety} onChange={setSafety} label="Món còn an toàn thực phẩm đến hết giờ vàng." />
       </div>
-      {publish.error && <div className="mt-2"><ErrorBox error={publish.error} /></div>}
-      {decline.error && <div className="mt-2"><ErrorBox error={decline.error} /></div>}
-      <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:justify-end">
-        <Button variant="secondary" loading={decline.isPending} disabled={busy || rec.decision === 'declined'} onClick={() => decline.mutate()}>
-          Không mở giờ vàng món này
+      {publish.error && (
+        <div className="mt-2">
+          <ErrorBox error={publish.error} />
+        </div>
+      )}
+      {decline.error && (
+        <div className="mt-2">
+          <ErrorBox error={decline.error} />
+        </div>
+      )}
+      <div className="mt-3 flex flex-col-reverse gap-2 sm:flex-row sm:items-center sm:justify-end">
+        <Button variant="ghost" loading={decline.isPending} disabled={busy || rec.decision === 'declined'} onClick={() => decline.mutate()}>
+          Không mở món này
         </Button>
         <Button loading={publish.isPending} disabled={busy || kBad || !safety || R === 0} onClick={() => publish.mutate()}>
-          Đăng {k && !kBad ? `${k} suất × ${formatMoney(price)}` : 'giờ vàng'}
+          Đăng giờ vàng
         </Button>
       </div>
-      {R === 0 && <p className="mt-2 text-xs text-ink-mute">Không còn suất tự do mẻ chiều để mở giờ vàng.</p>}
+      {R === 0 && <p className="mt-2 text-xs text-ink-mute">Hết suất mẻ chiều để mở giờ vàng.</p>}
     </Card>
   );
 }
@@ -229,7 +261,7 @@ function ActiveOfferCard({ item, offer }: { item: GhRecItem; offer: GhOffer }) {
   const toast = useToast();
   const cancel = useMutation({
     mutationFn: () => api.cancelOffer(offer.offer_id),
-    onSuccess: () => toast.show({ tone: 'info', title: `Đã hủy ưu đãi “${item.name}” — AI tính lại đề xuất mới` }),
+    onSuccess: () => toast.show({ tone: 'info', title: `Đã hủy ưu đãi “${item.name}”` }),
   });
   return (
     <Card as="article" title={item.name} actions={<Badge tone="ok">đã đăng</Badge>}>
@@ -238,7 +270,7 @@ function ActiveOfferCard({ item, offer }: { item: GhRecItem; offer: GhOffer }) {
       {clock.phase === 'P6' && (
         <div className="mt-3 flex justify-end">
           <Button size="sm" variant="danger" loading={cancel.isPending} onClick={() => cancel.mutate()}>
-            Hủy ưu đãi (chỉ trước 18:00)
+            Hủy ưu đãi
           </Button>
         </div>
       )}
@@ -262,9 +294,11 @@ function OfferLine({ offer }: { offer: GhOffer }) {
         <Money vnd={offer.list_price_vnd} strike /> · {formatClockTime(offer.window_start)}–{formatClockTime(offer.window_end)}{' '}
         <Badge tone={st.tone}>{st.label}</Badge>
       </p>
-      <p className="text-xs text-ink-mute">
-        Còn {offer.qty_remaining} · đang giữ {offer.held_qty} · đã lấy {offer.picked_up_qty}
-      </p>
+      <div className="mt-1 flex flex-wrap gap-1">
+        <Badge>còn {offer.qty_remaining}</Badge>
+        <Badge tone="info">giữ {offer.held_qty}</Badge>
+        <Badge tone="ok">lấy {offer.picked_up_qty}</Badge>
+      </div>
     </div>
   );
 }
@@ -272,18 +306,19 @@ function OfferLine({ offer }: { offer: GhOffer }) {
 function OffersSection() {
   const q = useQuery({ queryKey: qk.ghOffers, queryFn: ({ signal }) => api.ghOffers(signal) });
   return (
-    <Card title="Ưu đãi giờ vàng của quán" subtitle="Cập nhật theo từng bước giờ của đồng hồ mô phỏng (18:00, 19:00, 20:00).">
+    <Card title="Ưu đãi của quán">
       {q.isPending && <Spinner />}
       {q.error && <ErrorBox error={q.error} onRetry={() => void q.refetch()} />}
-      {q.data && isNotAvailable(q.data) && <PhaseNotice>Chưa có ưu đãi.</PhaseNotice>}
-      {q.data && !isNotAvailable(q.data) &&
+      {q.data && isNotAvailable(q.data) && <PhaseHint>Chưa có ưu đãi.</PhaseHint>}
+      {q.data &&
+        !isNotAvailable(q.data) &&
         (q.data.offers.length === 0 ? (
-          <Alert tone="info">Quán chưa đăng ưu đãi giờ vàng nào hôm nay.</Alert>
+          <Empty>Hôm nay quán chưa đăng giờ vàng.</Empty>
         ) : (
-          <ul className="space-y-2">
+          <ul className="divide-y divide-ink-line">
             {q.data.offers.map((o) => (
-              <li key={o.offer_id} className="rounded-xl border border-ink-line p-3">
-                <p className="mb-1 font-medium">{o.name}</p>
+              <li key={o.offer_id} className="py-2">
+                <p className="font-medium">{o.name}</p>
                 <OfferLine offer={o} />
               </li>
             ))}

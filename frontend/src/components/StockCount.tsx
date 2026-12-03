@@ -9,17 +9,17 @@ import { Button, ErrorBox, IntInput } from './ui';
 
 const COPY: Record<CheckpointContext, { label: string; placeholder: string; examples: string[]; formTitle: string; submit: string }> = {
   afternoon_16h: {
-    label: 'Báo số suất mẻ chiều đang có bằng câu nói',
-    placeholder: 'Ví dụ: cơm sườn còn 14, bì chả còn 6',
+    label: 'Nói số suất mẻ chiều còn',
+    placeholder: 'cơm sườn còn 14, bì chả còn 6',
     examples: ['cơm sườn còn 14, bì chả còn 6'],
-    formTitle: 'Hoặc nhập số đã đếm',
+    formTitle: 'Hoặc nhập số',
     submit: 'Gửi số đã đếm',
   },
   end_of_day: {
-    label: 'Báo số dư cuối ngày bằng câu nói',
-    placeholder: 'Ví dụ: còn 3 suất sườn, bì chả hết sạch',
+    label: 'Nói số suất còn dư',
+    placeholder: 'còn 3 suất sườn, bì chả hết sạch',
     examples: ['còn 3 suất sườn, bì chả hết sạch'],
-    formTitle: 'Hoặc nhập số dư từng món',
+    formTitle: 'Hoặc nhập số',
     submit: 'Gửi số dư',
   },
 };
@@ -50,7 +50,7 @@ export function StockCount({ context, data }: { context: CheckpointContext; data
       setDraft(null);
       toast.show({
         tone: 'success',
-        title: context === 'afternoon_16h' ? 'Đã ghi số suất mẻ chiều — đề xuất giờ vàng được tính lại' : 'Đã đối soát cuối ngày',
+        title: context === 'afternoon_16h' ? 'Đã ghi số suất · đề xuất giờ vàng tính lại' : 'Đã đối soát cuối ngày',
       });
     },
   });
@@ -75,6 +75,7 @@ export function StockCount({ context, data }: { context: CheckpointContext; data
         placeholder={copy.placeholder}
         examples={copy.examples}
         submitLabel="Đọc câu nói"
+        submitVariant="secondary"
         loading={parse.isPending}
         onSubmit={(t) => parse.mutate(t)}
       />
@@ -92,7 +93,7 @@ export function StockCount({ context, data }: { context: CheckpointContext; data
         />
       )}
       {context === 'end_of_day' && draft && (
-        <p className="text-xs text-ink-mute">Món bạn không nhắc tới được giữ theo số dự kiến trong sổ.</p>
+        <p className="text-xs text-ink-mute">Món không nhắc tới giữ theo sổ.</p>
       )}
 
       <div>
@@ -104,10 +105,11 @@ export function StockCount({ context, data }: { context: CheckpointContext; data
                 <label htmlFor={`count-${context}-${i.item_id}`} className="block font-medium">
                   {i.name}
                 </label>
-                <p className="text-xs text-ink-mute">
-                  Theo sổ: {i.expected_on_hand} suất (tự do {i.free_stock}
-                  {i.open_preorders > 0 ? `, đặt trước chưa lấy ${i.open_preorders}` : ''}
-                  {i.open_gh > 0 ? `, giờ vàng đang giữ/đăng ${i.open_gh}` : ''})
+                <p
+                  className="text-xs text-ink-mute"
+                  title={`Tự do ${i.free_stock}; đặt trước chưa lấy ${i.open_preorders}; giờ vàng đang giữ/đăng ${i.open_gh}`}
+                >
+                  sổ {i.expected_on_hand} · tự do {i.free_stock}
                   {i.reported_on_hand !== null ? ` · đã báo ${i.reported_on_hand}` : ''}
                 </p>
               </div>

@@ -5,11 +5,11 @@ import { isNotAvailable } from '../../api/client';
 import { api, qk } from '../../api/endpoints';
 import type { CookPlanData, CookPlanItem } from '../../api/types';
 import { useToast } from '../../components/Toast';
-import { Alert, Badge, Button, Card, ErrorBox, Explanations, IntInput, Money, PageTitle, PhaseNotice, SimTag, Spinner } from '../../components/ui';
+import { Badge, Button, Card, Details, ErrorBox, Explanations, IntInput, Money, PageTitle, PhaseHint, SimTag, Spinner, cx } from '../../components/ui';
 import { useClock } from '../../hooks/clock';
-import { phaseIn } from '../../lib/clock';
+import { opensAt, phaseIn } from '../../lib/clock';
 
-/** UC-M05: two-batch cook plan (lunch 10:00, dinner 16:00), approved as a whole. */
+/** "Bếp" (UC-M05): two-batch cook plan (lunch 10:00, dinner 16:00), approved as a whole at P4; read-only after. */
 export function CookPlanPage() {
   const { clock } = useClock();
   const readable = phaseIn(clock.phase, ['P4', 'P5', 'P6', 'P7', 'P8']);
@@ -17,16 +17,17 @@ export function CookPlanPage() {
 
   return (
     <div className="space-y-4">
-      <PageTitle
-        title="Kế hoạch nấu"
-        description="B · Đặt trước: suất đặt trước đã khóa là nhu cầu chắc chắn; AI cộng dự báo khách vãng lai để đề xuất hai mẻ, không vượt P90 dự báo (không nấu thêm để dành bán giờ vàng)."
-      />
-      {!readable && <PhaseNotice>Kế hoạch nấu được tính lúc P4 · 10:00 (Thứ Năm), sau khi đóng đặt trước trong ngày.</PhaseNotice>}
+      <PageTitle title="Bếp" description="Hai mẻ: trưa 10:00, chiều 16:00." />
+      {!readable && <PhaseHint>Kế hoạch nấu: {opensAt('P4').toLowerCase()}</PhaseHint>}
       {readable && q.isPending && <Spinner />}
       {q.error && <ErrorBox error={q.error} onRetry={() => void q.refetch()} />}
-      {q.data && isNotAvailable(q.data) && <PhaseNotice>Kế hoạch nấu đang được tính…</PhaseNotice>}
+      {q.data && isNotAvailable(q.data) && <PhaseHint>Đang tính kế hoạch nấu…</PhaseHint>}
       {q.data && !isNotAvailable(q.data) && (
-        <PlanEditor key={`${q.data.plan_status}:${q.data.items.map((i) => `${i.recommended_lunch_qty}/${i.recommended_dinner_qty}`).join(',')}`} plan={q.data} canApprove={clock.phase === 'P4'} />
+        <PlanEditor
+          key={`${q.data.plan_status}:${q.data.items.map((i) => `${i.recommended_lunch_qty}/${i.recommended_dinner_qty}`).join(',')}`}
+          plan={q.data}
+          canApprove={clock.phase === 'P4'}
+        />
       )}
     </div>
   );
@@ -37,11 +38,11 @@ type Qty = { lunch: number | null; dinner: number | null };
 function PlanEditor({ plan, canApprove }: { plan: CookPlanData; canApprove: boolean }) {
   const toast = useToast();
   const approved = plan.plan_status === 'approved';
-  const [qty, setQty] = useState<Record<string, Qty>>(() =>
+  const initial = (): Record<string, Qty> =>
     Object.fromEntries(
       plan.items.map((i) => [i.item_id, { lunch: i.approved_lunch_qty ?? i.recommended_lunch_qty, dinner: i.approved_dinner_qty ?? i.recommended_dinner_qty }]),
-    ),
-  );
+    );
+  const [qty, setQty] = useState<Record<string, Qty>>(initial);
   const approve = useMutation({
     mutationFn: (mode: 'recommended' | 'edited') =>
       api.approveCookPlan({
@@ -52,7 +53,7 @@ function PlanEditor({ plan, canApprove }: { plan: CookPlanData; canApprove: bool
             : { item_id: i.item_id, lunch_qty: q.lunch ?? 0, dinner_qty: q.dinner ?? 0 };
         }),
       }),
-    onSuccess: () => toast.show({ tone: 'success', title: 'Đã duyệt kế hoạch nấu: mẻ trưa đã nấu, mẻ chiều sẽ nấu lúc 16:00' }),
+    onSuccess: () => toast.show({ tone: 'success', title: 'Đã duyệt kế hoạch nấu' }),
   });
 
   const edited = plan.items.some((i) => {
@@ -63,40 +64,72 @@ function PlanEditor({ plan, canApprove }: { plan: CookPlanData; canApprove: bool
     const q = qty[i.item_id];
     return !q || q.lunch === null || q.dinner === null || q.lunch < i.lunch_min || q.lunch > i.lunch_max || q.dinner < 0 || q.dinner > i.dinner_max;
   });
-  const total = plan.items.reduce((s, i) => s + (qty[i.item_id]?.lunch ?? 0) + (qty[i.item_id]?.dinner ?? 0), 0);
+  const sum = (k: 'lunch' | 'dinner') => plan.items.reduce((s, i) => s + (qty[i.item_id]?.[k] ?? 0), 0);
+  const total = sum('lunch') + sum('dinner');
+  const editable = !approved && canApprove;
 
   return (
     <div className="space-y-3">
-      {approved ? (
-        <Alert tone="success">Kế hoạch đã duyệt. Mẻ trưa đã nấu lúc 10:00; mẻ chiều nấu lúc 16:00. Kế hoạch đã duyệt không sửa được.</Alert>
-      ) : canApprove ? (
-        <Alert tone="info">Duyệt cả kế hoạch một lần (mọi món). Không có lựa chọn bỏ qua: suất đặt trước đã khóa phải được nấu.</Alert>
-      ) : null}
-      {plan.items.map((i) => (
-        <ItemCard
-          key={i.item_id}
-          item={i}
-          value={qty[i.item_id] ?? { lunch: i.recommended_lunch_qty, dinner: i.recommended_dinner_qty }}
-          readOnly={approved || !canApprove}
-          onChange={(v) => setQty((s) => ({ ...s, [i.item_id]: v }))}
-        />
-      ))}
-      <p className="text-sm text-ink-mute">
-        Tổng: <strong className="text-ink">{total}</strong> / sức nấu {plan.daily_cook_capacity} suất
-        {total > plan.daily_cook_capacity && <span className="text-red-700"> — vượt sức nấu</span>}
-      </p>
-      <Explanations items={plan.explanations} />
-      {approve.error && <ErrorBox error={approve.error} title="Chưa duyệt được — không có gì được ghi" />}
-      {!approved && canApprove && (
-        <div className="flex flex-col gap-2 sm:flex-row sm:justify-end">
-          <Button variant="secondary" loading={approve.isPending} disabled={!edited || outOfBounds.length > 0} onClick={() => approve.mutate('edited')}>
-            Duyệt kế hoạch đã sửa
-          </Button>
-          <Button loading={approve.isPending} onClick={() => approve.mutate('recommended')}>
-            Duyệt theo đề xuất
-          </Button>
+      <Card tone={editable ? 'brand' : 'default'}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="grid grid-cols-3 gap-4">
+            <BigNum label="Mẻ trưa" value={sum('lunch')} />
+            <BigNum label="Mẻ chiều" value={sum('dinner')} />
+            <BigNum label="Sức nấu" value={plan.daily_cook_capacity} muted />
+          </div>
+          {approved ? <Badge tone="ok">đã duyệt</Badge> : <Badge tone="brand">AI đề xuất</Badge>}
         </div>
-      )}
+        {total > plan.daily_cook_capacity && <p className="mt-2 text-sm text-red-700">Vượt sức nấu ({total} suất).</p>}
+        {editable && (
+          <>
+            {approve.error && (
+              <div className="mt-3">
+                <ErrorBox error={approve.error} title="Chưa duyệt được — chưa ghi gì" />
+              </div>
+            )}
+            <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:items-center">
+              {edited ? (
+                <Button loading={approve.isPending} disabled={outOfBounds.length > 0} onClick={() => approve.mutate('edited')}>
+                  Duyệt bản đã sửa
+                </Button>
+              ) : (
+                <Button loading={approve.isPending} onClick={() => approve.mutate('recommended')}>
+                  Duyệt theo đề xuất
+                </Button>
+              )}
+              {edited && (
+                <Button variant="ghost" disabled={approve.isPending} onClick={() => setQty(initial())}>
+                  Về đề xuất AI
+                </Button>
+              )}
+            </div>
+            <p className="mt-2 text-xs text-ink-mute">Duyệt một lần cho mọi món. Suất đặt trước đã khóa luôn được nấu.</p>
+          </>
+        )}
+        {approved && <p className="mt-2 text-sm text-ink-mute">Mẻ trưa đã nấu; mẻ chiều nấu lúc 16:00.</p>}
+      </Card>
+
+      <ul className="space-y-2">
+        {plan.items.map((i) => (
+          <ItemRow
+            key={i.item_id}
+            item={i}
+            value={qty[i.item_id] ?? { lunch: i.recommended_lunch_qty, dinner: i.recommended_dinner_qty }}
+            readOnly={!editable}
+            onChange={(v) => setQty((s) => ({ ...s, [i.item_id]: v }))}
+          />
+        ))}
+      </ul>
+      <Explanations items={plan.explanations} />
+    </div>
+  );
+}
+
+function BigNum({ label, value, muted }: { label: string; value: number; muted?: boolean }) {
+  return (
+    <div>
+      <p className="text-xs text-ink-mute">{label}</p>
+      <p className={cx('text-2xl font-bold tabular-nums', muted ? 'text-ink-mute' : 'text-ink')}>{value}</p>
     </div>
   );
 }
@@ -119,60 +152,49 @@ function Stepper({
   onChange: (v: number | null) => void;
 }) {
   const bad = value === null || value < min || value > max;
+  if (readOnly) {
+    return (
+      <div>
+        <p className="text-xs text-ink-mute">{label}</p>
+        <p className="text-lg font-semibold tabular-nums">{value ?? '—'}</p>
+      </div>
+    );
+  }
   return (
     <div>
       <label htmlFor={id} className="block text-xs text-ink-mute">
         {label} <span className="whitespace-nowrap">({min}–{max})</span>
       </label>
       <div className="mt-1 flex items-center gap-1">
-        {!readOnly && (
-          <Button size="sm" variant="secondary" aria-label={`Bớt 1 — ${label}`} disabled={value === null || value <= min} onClick={() => onChange((value ?? min) - 1)}>
-            <Minus className="h-4 w-4" aria-hidden />
-          </Button>
-        )}
-        <IntInput id={id} value={value} min={min} max={max} disabled={readOnly} invalid={!readOnly && bad} onChange={onChange} className="w-20 text-center" />
-        {!readOnly && (
-          <Button size="sm" variant="secondary" aria-label={`Thêm 1 — ${label}`} disabled={value !== null && value >= max} onClick={() => onChange((value ?? min) + 1)}>
-            <Plus className="h-4 w-4" aria-hidden />
-          </Button>
-        )}
+        <Button size="sm" variant="secondary" aria-label={`Bớt 1 — ${label}`} disabled={value === null || value <= min} onClick={() => onChange((value ?? min) - 1)}>
+          <Minus className="h-4 w-4" aria-hidden />
+        </Button>
+        <IntInput id={id} value={value} min={min} max={max} invalid={bad} onChange={onChange} className="w-16 text-center" />
+        <Button size="sm" variant="secondary" aria-label={`Thêm 1 — ${label}`} disabled={value !== null && value >= max} onClick={() => onChange((value ?? min) + 1)}>
+          <Plus className="h-4 w-4" aria-hidden />
+        </Button>
       </div>
-      {!readOnly && bad && <p className="mt-1 text-xs text-red-700">Trong khoảng {min}–{max}</p>}
+      {bad && <p className="mt-1 text-xs text-red-700">Trong khoảng {min}–{max}</p>}
     </div>
   );
 }
 
-function ItemCard({ item, value, readOnly, onChange }: { item: CookPlanItem; value: Qty; readOnly: boolean; onChange: (v: Qty) => void }) {
+function ItemRow({ item, value, readOnly, onChange }: { item: CookPlanItem; value: Qty; readOnly: boolean; onChange: (v: Qty) => void }) {
   return (
-    <Card as="article" title={item.name} actions={item.status === 'approved' ? <Badge tone="ok">đã duyệt</Badge> : <Badge tone="brand">đề xuất</Badge>}>
-      <div className="grid grid-cols-2 gap-2 text-xs text-ink-mute sm:grid-cols-4">
-        <span>
-          Suất đặt trước đã khóa
-          <span className="block text-sm font-semibold text-ink">{item.locked_preorders}</span>
-        </span>
-        <span>
-          Dự báo vãng lai P10–P50–P90 <SimTag text="dự báo" />
-          <span className="block text-sm font-semibold tabular-nums text-ink">
-            {item.walk_p10} – {item.walk_p50} – {item.walk_p90}
-          </span>
-        </span>
-        <span>
-          Đề xuất AI
-          <span className="block text-sm font-semibold text-ink">
-            trưa {item.recommended_lunch_qty} · chiều {item.recommended_dinner_qty}
-          </span>
-        </span>
-        <span>
-          Kỳ vọng <SimTag />
-          <span className="block text-sm text-ink">
-            dư {item.expected_waste} suất · lãi <Money vnd={item.expected_profit_vnd} />
-          </span>
-        </span>
+    <li className="rounded-2xl border border-ink-line bg-white p-3 shadow-sm">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h2 className="font-semibold">{item.name}</h2>
+        <div className="flex flex-wrap gap-1">
+          <Badge tone="brand">{item.locked_preorders} đặt trước</Badge>
+          <Badge>
+            vãng lai {item.walk_p10}–{item.walk_p90}
+          </Badge>
+        </div>
       </div>
-      <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <div className="mt-2 grid grid-cols-2 gap-3">
         <Stepper
           id={`${item.item_id}-lunch`}
-          label="Mẻ trưa (nấu 10:00)"
+          label="Trưa"
           value={value.lunch}
           min={item.lunch_min}
           max={item.lunch_max}
@@ -181,7 +203,7 @@ function ItemCard({ item, value, readOnly, onChange }: { item: CookPlanItem; val
         />
         <Stepper
           id={`${item.item_id}-dinner`}
-          label="Mẻ chiều (nấu 16:00)"
+          label="Chiều"
           value={value.dinner}
           min={0}
           max={item.dinner_max}
@@ -189,10 +211,37 @@ function ItemCard({ item, value, readOnly, onChange }: { item: CookPlanItem; val
           onChange={(v) => onChange({ ...value, dinner: v })}
         />
       </div>
-      <p className="mt-2 text-xs text-ink-mute">
-        Bán vãng lai kỳ vọng {item.expected_walk_sales} suất, giờ vàng kỳ vọng {item.expected_gh_sales} suất (mô phỏng).
-        {item.dinner_cooked_qty !== null ? ` Mẻ chiều đã nấu: ${item.dinner_cooked_qty} suất.` : ''}
-      </p>
-    </Card>
+      <Details summary="Chi tiết" className="mt-2">
+        <dl className="grid grid-cols-[auto,1fr] gap-x-3 gap-y-1 text-sm">
+          <dt className="text-ink-mute">AI đề xuất</dt>
+          <dd className="text-right tabular-nums">
+            trưa {item.recommended_lunch_qty} · chiều {item.recommended_dinner_qty}
+          </dd>
+          <dt className="text-ink-mute">
+            Vãng lai P10–P50–P90 <SimTag text="dự báo" />
+          </dt>
+          <dd className="text-right tabular-nums">
+            {item.walk_p10} – {item.walk_p50} – {item.walk_p90}
+          </dd>
+          <dt className="text-ink-mute">
+            Kỳ vọng <SimTag />
+          </dt>
+          <dd className="text-right tabular-nums">
+            bán {item.expected_walk_sales} · giờ vàng {item.expected_gh_sales} · dư {item.expected_waste}
+          </dd>
+          <dt className="text-ink-mute">Lãi kỳ vọng</dt>
+          <dd className="text-right">
+            <Money vnd={item.expected_profit_vnd} />
+          </dd>
+          {item.dinner_cooked_qty !== null && (
+            <>
+              <dt className="text-ink-mute">Mẻ chiều đã nấu</dt>
+              <dd className="text-right tabular-nums">{item.dinner_cooked_qty}</dd>
+            </>
+          )}
+        </dl>
+      </Details>
+      {item.status === 'approved' && <span className="sr-only">Đã duyệt</span>}
+    </li>
   );
 }

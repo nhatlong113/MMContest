@@ -71,7 +71,7 @@ export function UtteranceDraft({
   return (
     <div className="space-y-3 rounded-xl border border-brand-200 bg-brand-50/40 p-3">
       <div className="flex flex-wrap items-center gap-1">
-        <p className="text-sm font-medium">Bản nháp AI hiểu từ câu nói — kiểm tra rồi xác nhận</p>
+        <p className="text-sm font-medium">AI hiểu như sau — kiểm tra rồi lưu</p>
         <FallbackTag show={parse.fallback_used} />
       </div>
       {rows.length === 0 && <Alert tone="warn">Chưa đọc được mục nào. Hãy nói rõ tên và số lượng, ví dụ “còn 2 ký sườn”.</Alert>}
@@ -145,7 +145,7 @@ export function UtteranceDraft({
       )}
       <div className="flex flex-wrap justify-end gap-2">
         <Button variant="secondary" onClick={onCancel}>
-          Hủy bản nháp
+          Bỏ
         </Button>
         <Button
           variant="ok"
@@ -156,7 +156,7 @@ export function UtteranceDraft({
           {confirmLabel}
         </Button>
       </div>
-      {invalid && rows.length > 0 && <p className="text-xs text-ink-mute">Mỗi dòng cần chọn mục và có số lượng ≥ 0 trước khi xác nhận.</p>}
+      {invalid && rows.length > 0 && <p className="text-xs text-ink-mute">Mỗi dòng cần chọn mục và có số ≥ 0.</p>}
     </div>
   );
 }

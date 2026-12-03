@@ -19,14 +19,14 @@ export function northStarVerdict(ns: NorthStar): NorthStarVerdict {
   if (lostMore) {
     return ns.portions_saved > 0
       ? { kind: 'undercooked', label: `Cảnh báo: ${UNDERCOOK_WARNING}` }
-      : { kind: 'undercooked', label: 'Cảnh báo: số khách vãng lai bị lỡ cao hơn cách làm thông thường' };
+      : { kind: 'undercooked', label: 'Cảnh báo: lỡ nhiều khách hơn cách cũ' };
   }
   if (profitLower) {
     return {
       kind: 'profit_lower',
-      label: 'Chưa công bố "giảm lãng phí": lãi gộp thấp hơn cách làm thông thường',
+      label: 'Lãi thấp hơn cách cũ — chưa tính là giảm lãng phí',
     };
   }
-  if (ns.portions_saved > 0) return { kind: 'reduced', label: 'Giảm lãng phí (mô phỏng)' };
-  return { kind: 'not_reduced', label: 'Chưa giảm được lãng phí so với cách làm thông thường' };
+  if (ns.portions_saved > 0) return { kind: 'reduced', label: 'Giảm lãng phí' };
+  return { kind: 'not_reduced', label: 'Chưa giảm lãng phí so với cách cũ' };
 }

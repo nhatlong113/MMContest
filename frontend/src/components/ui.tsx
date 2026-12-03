@@ -1,4 +1,4 @@
-import { AlertTriangle, CheckCircle2, Info, Loader2, XCircle } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, ChevronDown, Clock3, Info, Loader2, XCircle } from 'lucide-react';
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 import { useId } from 'react';
 import { Link } from 'react-router-dom';
@@ -10,14 +10,17 @@ export function cx(...parts: (string | number | false | null | undefined)[]): st
 }
 
 // ------------------------------------------------------------------------------------------------ Button
-type Variant = 'primary' | 'secondary' | 'ghost' | 'danger' | 'ok';
+type Variant = 'primary' | 'secondary' | 'ghost' | 'ghostDanger' | 'danger' | 'ok' | 'inverse';
 
 const VARIANTS: Record<Variant, string> = {
   primary: 'bg-brand-600 text-white hover:bg-brand-700 disabled:bg-brand-300',
   secondary: 'bg-white text-ink border border-ink-line hover:bg-ink-surface disabled:text-ink-mute',
   ghost: 'text-brand-700 hover:bg-brand-50 disabled:text-ink-mute',
+  ghostDanger: 'text-red-700 hover:bg-red-50 disabled:text-ink-mute',
   danger: 'bg-white text-red-700 border border-red-200 hover:bg-red-50 disabled:text-red-300',
   ok: 'bg-ok-600 text-white hover:bg-ok-700 disabled:bg-ok-200',
+  /** On a dark brand surface. */
+  inverse: 'bg-white text-brand-700 shadow-sm hover:bg-brand-50 disabled:text-brand-300 focus-visible:outline-white',
 };
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -123,13 +126,83 @@ export function Card({
 
 export function PageTitle({ title, description, children }: { title: string; description?: ReactNode; children?: ReactNode }) {
   return (
-    <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
+    <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
       <div className="min-w-0">
         <h1 className="text-xl font-bold text-ink">{title}</h1>
-        {description && <p className="mt-1 text-sm text-ink-mute">{description}</p>}
+        {description && <p className="mt-0.5 text-sm text-ink-mute">{description}</p>}
       </div>
       {children}
     </div>
+  );
+}
+
+/** Collapsible block for secondary detail ("Chi tiết", "Vì sao?"): closed by default, native <details>. */
+export function Details({
+  summary,
+  children,
+  defaultOpen,
+  className,
+}: {
+  summary: ReactNode;
+  children: ReactNode;
+  defaultOpen?: boolean;
+  className?: string;
+}) {
+  return (
+    <details className={cx('group rounded-xl border border-ink-line bg-white', className)} open={defaultOpen}>
+      <summary className="flex min-h-[40px] cursor-pointer list-none items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm font-medium text-ink hover:bg-ink-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-600 [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0">{summary}</span>
+        <ChevronDown className="h-4 w-4 shrink-0 text-ink-mute transition-transform group-open:rotate-180" aria-hidden />
+      </summary>
+      <div className="border-t border-ink-line px-3 py-3">{children}</div>
+    </details>
+  );
+}
+
+/** One-line "not now" hint for a feature that opens in another phase (e.g. "Mở lúc 16:00"). */
+export function PhaseHint({ children, className }: { children: ReactNode; className?: string }) {
+  return (
+    <p role="note" className={cx('flex items-center gap-2 rounded-xl bg-ink-surface px-3 py-2 text-sm text-ink-mute', className)}>
+      <Clock3 className="h-4 w-4 shrink-0" aria-hidden />
+      <span className="min-w-0">{children}</span>
+    </p>
+  );
+}
+
+/** Segmented single choice (radio group semantics). */
+export function Segmented<T extends string | number>({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: T;
+  options: { value: T; label: string }[];
+  onChange: (v: T) => void;
+}) {
+  const name = useId();
+  return (
+    <fieldset className="min-w-0">
+      <legend className="mb-1 text-xs font-medium text-ink-mute">{label}</legend>
+      <div className="inline-flex rounded-xl border border-ink-line bg-ink-surface p-0.5">
+        {options.map((o) => {
+          const checked = o.value === value;
+          return (
+            <label
+              key={String(o.value)}
+              className={cx(
+                'flex min-h-[36px] cursor-pointer items-center rounded-[10px] px-3 text-sm font-medium has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-brand-600',
+                checked ? 'bg-white text-brand-700 shadow-sm' : 'text-ink-mute hover:text-ink',
+              )}
+            >
+              <input type="radio" name={name} className="sr-only" checked={checked} onChange={() => onChange(o.value)} />
+              {o.label}
+            </label>
+          );
+        })}
+      </div>
+    </fieldset>
   );
 }
 
@@ -260,15 +333,6 @@ export function Empty({ children }: { children: ReactNode }) {
   return <p className="rounded-xl border border-dashed border-ink-line bg-ink-surface p-4 text-center text-sm text-ink-mute">{children}</p>;
 }
 
-/** Shown when a screen is not usable in the current phase. */
-export function PhaseNotice({ children }: { children: ReactNode }) {
-  return (
-    <div className="rounded-xl border border-ink-line bg-ink-surface p-3 text-sm text-ink-mute" role="note">
-      {children}
-    </div>
-  );
-}
-
 // ------------------------------------------------------------------------------------------------ Form controls
 export function Field({
   label,
@@ -385,18 +449,17 @@ export function KV({ items }: { items: { k: ReactNode; v: ReactNode }[] }) {
   );
 }
 
-/** Template sentences from the server, shown exactly as returned (BR-21). */
-export function Explanations({ items, title = 'Giải thích' }: { items: string[] | undefined; title?: string }) {
+/** Template sentences from the server, shown exactly as returned (BR-21), folded under "Vì sao?". */
+export function Explanations({ items, title = 'Vì sao?' }: { items: string[] | undefined; title?: string }) {
   if (!items || items.length === 0) return null;
   return (
-    <div className="mt-3 rounded-xl bg-ink-surface p-3 text-sm">
-      <p className="mb-1 font-medium text-ink">{title}</p>
-      <ul className="list-disc space-y-0.5 pl-5 text-ink-mute">
+    <Details summary={title} className="mt-3">
+      <ul className="list-disc space-y-0.5 pl-5 text-sm text-ink-mute">
         {items.map((s, i) => (
           <li key={i}>{s}</li>
         ))}
       </ul>
-    </div>
+    </Details>
   );
 }
 
@@ -409,7 +472,7 @@ export function Stat({ label, value, sub, tone = 'default' }: { label: ReactNode
       )}
     >
       <p className="text-xs text-ink-mute">{label}</p>
-      <p className="mt-0.5 text-lg font-semibold tabular-nums text-ink">{value}</p>
+      <p className="mt-0.5 text-base font-semibold tabular-nums text-ink sm:text-lg">{value}</p>
       {sub && <p className="mt-0.5 text-xs text-ink-mute">{sub}</p>}
     </div>
   );

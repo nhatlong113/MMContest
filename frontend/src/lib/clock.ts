@@ -5,75 +5,24 @@ export interface PhaseInfo {
   phase: Phase;
   title: string;
   time: string;
-  /** What the judge can do in this phase. */
+  /** "18:00" — clock time of the phase start. */
+  hhmm: string;
+  /** One short line: what the merchant does now. */
   merchantTodo: string;
+  /** One short line: what the buyer does now. */
   buyerTodo: string;
 }
 
 export const PHASES: readonly PhaseInfo[] = [
-  {
-    phase: 'P0',
-    title: 'Tối hôm trước',
-    time: 'Thứ Tư 09/12 · 18:00',
-    merchantTodo: 'Cập nhật tồn nguyên liệu bằng câu nói; có thể sửa giá và sức chứa đặt trước của món (chỉ ở P0).',
-    buyerTodo: 'Lập gói bữa trưa cho tuần bằng một câu nói.',
-  },
-  {
-    phase: 'P1',
-    title: 'Khóa đặt trước',
-    time: 'Thứ Tư 09/12 · 19:00',
-    merchantTodo: 'Xem nhu cầu nguyên liệu cho ngày mai, chọn tham gia gom đơn hoặc tự mua riêng.',
-    buyerTodo: 'Suất của Thứ Năm đã khóa; vẫn lập gói được cho các ngày sau.',
-  },
-  {
-    phase: 'P2',
-    title: 'Chốt gom đơn',
-    time: 'Thứ Tư 09/12 · 20:00',
-    merchantTodo: 'Xem kết quả gom đơn và tiền tiết kiệm so với mua riêng.',
-    buyerTodo: 'Đặt trước bữa trưa trong ngày (mở đến 10:00 sáng mai).',
-  },
-  {
-    phase: 'P3',
-    title: 'Nhận hàng',
-    time: 'Thứ Năm 10/12 · 06:00',
-    merchantTodo: 'Nhà cung cấp đã giao nguyên liệu (mô phỏng).',
-    buyerTodo: 'Vẫn đặt trước trong ngày được đến 10:00.',
-  },
-  {
-    phase: 'P4',
-    title: 'Kế hoạch nấu',
-    time: 'Thứ Năm 10/12 · 10:00',
-    merchantTodo: 'Duyệt kế hoạch nấu hai mẻ (mẻ trưa 10:00, mẻ chiều 16:00).',
-    buyerTodo: 'Đặt trong ngày đã đóng. Xem đơn và mã lấy món.',
-  },
-  {
-    phase: 'P5',
-    title: 'Giờ trưa',
-    time: 'Thứ Năm 10/12 · 12:00',
-    merchantTodo: 'Xác nhận người mua lấy suất bằng mã lấy món (11:00–13:30).',
-    buyerTodo: 'Đến lấy suất đặt trước (mã lấy món trong "Đơn của tôi").',
-  },
-  {
-    phase: 'P6',
-    title: 'Kiểm kho',
-    time: 'Thứ Năm 10/12 · 16:00',
-    merchantTodo: 'Báo số suất mẻ chiều bằng câu nói; duyệt và đăng giờ vàng (tick an toàn thực phẩm).',
-    buyerTodo: 'Giờ vàng mở lúc 18:00.',
-  },
-  {
-    phase: 'P7',
-    title: 'Giờ vàng',
-    time: 'Thứ Năm 10/12 · 18:00–20:00',
-    merchantTodo: 'Theo dõi ưu đãi, xác nhận người mua lấy món bằng mã.',
-    buyerTodo: 'Tìm món giờ vàng bằng câu nói, đặt giữ combo, đến lấy.',
-  },
-  {
-    phase: 'P8',
-    title: 'Đóng ngày',
-    time: 'Thứ Năm 10/12 · 21:00',
-    merchantTodo: 'Xác nhận số dư cuối ngày, xem tổng kết và so sánh với cách làm thông thường (mô phỏng).',
-    buyerTodo: 'Xem tiền tiết kiệm và số suất giờ vàng đã cứu.',
-  },
+  { phase: 'P0', title: 'Tối hôm trước', time: 'Thứ Tư 09/12 · 18:00', hhmm: '18:00', merchantTodo: 'Cập nhật tồn nguyên liệu', buyerTodo: 'Lập gói bữa trưa' },
+  { phase: 'P1', title: 'Khóa đặt trước', time: 'Thứ Tư 09/12 · 19:00', hhmm: '19:00', merchantTodo: 'Chọn gom đơn hay mua riêng', buyerTodo: 'Suất Thứ Năm đã khóa' },
+  { phase: 'P2', title: 'Chốt gom đơn', time: 'Thứ Tư 09/12 · 20:00', hhmm: '20:00', merchantTodo: 'Xem tiền tiết kiệm gom đơn', buyerTodo: 'Đặt bữa trưa trong ngày' },
+  { phase: 'P3', title: 'Nhận hàng', time: 'Thứ Năm 10/12 · 06:00', hhmm: '06:00', merchantTodo: 'Nguyên liệu đã giao', buyerTodo: 'Đặt trong ngày đến 10:00' },
+  { phase: 'P4', title: 'Kế hoạch nấu', time: 'Thứ Năm 10/12 · 10:00', hhmm: '10:00', merchantTodo: 'Duyệt kế hoạch nấu', buyerTodo: 'Xem mã lấy món' },
+  { phase: 'P5', title: 'Giờ trưa', time: 'Thứ Năm 10/12 · 12:00', hhmm: '12:00', merchantTodo: 'Xác nhận lấy món bằng mã', buyerTodo: 'Đến lấy suất trưa' },
+  { phase: 'P6', title: 'Kiểm kho', time: 'Thứ Năm 10/12 · 16:00', hhmm: '16:00', merchantTodo: 'Đếm suất, đăng giờ vàng', buyerTodo: 'Giờ vàng mở lúc 18:00' },
+  { phase: 'P7', title: 'Giờ vàng', time: 'Thứ Năm 10/12 · 18:00–20:00', hhmm: '18:00', merchantTodo: 'Xác nhận lấy món giờ vàng', buyerTodo: 'Tìm và giữ combo giờ vàng' },
+  { phase: 'P8', title: 'Đóng ngày', time: 'Thứ Năm 10/12 · 21:00', hhmm: '21:00', merchantTodo: 'Đối soát, xem tổng kết', buyerTodo: 'Xem tiền tiết kiệm' },
 ];
 
 export function phaseInfo(phase: Phase): PhaseInfo {
@@ -111,16 +60,23 @@ export function targetsAfter(phase: Phase, step: Step | null): AdvanceTarget[] {
 export function targetLabel(target: AdvanceTarget): string {
   switch (target) {
     case 'P7':
-      return 'P7 · Giờ vàng 18:00';
+      return 'Giờ vàng 18:00';
     case 'P7b':
-      return 'P7 · Giờ vàng 19:00';
+      return 'Giờ vàng 19:00';
     case 'P7c':
-      return 'P7 · Giờ vàng 20:00';
+      return 'Giờ vàng 20:00';
     default: {
       const info = phaseInfo(target);
-      return `${target} · ${info.title} (${info.time.split('· ')[1] ?? ''})`;
+      return `${info.title} · ${info.hhmm}`;
     }
   }
+}
+
+/** "Mở lúc 16:00" style hint for something that becomes available at `phase` (day added when it is Thursday). */
+export function opensAt(phase: Phase): string {
+  const info = phaseInfo(phase);
+  const thursday = info.time.startsWith('Thứ Năm');
+  return `Mở lúc ${info.hhmm}${thursday ? ' Thứ Năm' : ''}`;
 }
 
 /** "P7" + "P7b" → "P7b"; other phases → phase. */
