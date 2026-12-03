@@ -1,0 +1,1190 @@
+[
+ {
+  "date": "2026-08-11",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-12",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-13",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-14",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-15",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-16",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-17",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-08-18",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-08-19",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-08-20",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-21",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-22",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-23",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-24",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-25",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-26",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-27",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-28",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-29",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-30",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-08-31",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-01",
+  "dow": 1,
+  "is_holiday": true,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-02",
+  "dow": 2,
+  "is_holiday": true,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-03",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-04",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-05",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-06",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-07",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-08",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-09",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-10",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-11",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-12",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-13",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-14",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-15",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-16",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-17",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-18",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-19",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-20",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-21",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-22",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-23",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-24",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-25",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-26",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-09-27",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-28",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-29",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-09-30",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-01",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-02",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-03",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-04",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-05",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-06",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-07",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-08",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-09",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-10",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-11",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-12",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-13",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-14",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-15",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-16",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-17",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-18",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-19",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-20",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-21",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-22",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-23",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-24",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-25",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-26",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-27",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-28",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-29",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-10-30",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-10-31",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-01",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-02",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-03",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-04",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-05",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-06",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-07",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-08",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-09",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-10",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-11",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-12",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-13",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-14",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-15",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-16",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-17",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-18",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-19",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-20",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-21",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-22",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-23",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-24",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-25",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-26",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-27",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-28",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-11-29",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-11-30",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-01",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-02",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-03",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-04",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-05",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-06",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-07",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-08",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-09",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-10",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-11",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-12",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-13",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": true,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-14",
+  "dow": 0,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-15",
+  "dow": 1,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": true
+ },
+ {
+  "date": "2026-12-16",
+  "dow": 2,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-17",
+  "dow": 3,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": true,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-18",
+  "dow": 4,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": false,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-19",
+  "dow": 5,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ },
+ {
+  "date": "2026-12-20",
+  "dow": 6,
+  "is_holiday": false,
+  "is_synthetic": true,
+  "is_weekend": true,
+  "rain": false,
+  "rain_forecast": false
+ }
+]

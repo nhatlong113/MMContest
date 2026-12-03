@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: smartmarket-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false   # Neon connection string, set in the Render dashboard
+      - key: GEMINI_API_KEY
+        sync: false   # set in the Render dashboard, never in the repo
+      - key: LLM_MODE
+        value: live

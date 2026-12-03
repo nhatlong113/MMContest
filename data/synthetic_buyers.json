@@ -1,0 +1,795 @@
+[
+ {
+  "buyer_id": "B01",
+  "cluster_id": "C01",
+  "display_name": "An (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.28,
+  "p_meal_plan": 0.18,
+  "p_pickup": 0.87,
+  "p_same_day": 0.05,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "phở",
+    "bún",
+    "gà",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B02",
+  "cluster_id": "C01",
+  "display_name": "Bình (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.13,
+  "p_meal_plan": 0.29,
+  "p_pickup": 0.86,
+  "p_same_day": 0.18,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "xôi",
+    "trà sữa"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B03",
+  "cluster_id": "C01",
+  "display_name": "Châu (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.24,
+  "p_meal_plan": 0.38,
+  "p_pickup": 0.96,
+  "p_same_day": 0.09,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "xôi"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B04",
+  "cluster_id": "C01",
+  "display_name": "Dũng (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.47,
+  "p_meal_plan": 0.21,
+  "p_pickup": 0.97,
+  "p_same_day": 0.1,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bánh mì"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B05",
+  "cluster_id": "C01",
+  "display_name": "Giang (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.2,
+  "p_meal_plan": 0.19,
+  "p_pickup": 0.93,
+  "p_same_day": 0.07,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "phở",
+    "trà sữa"
+   ],
+   "not_spicy": false,
+   "vegetarian": true
+  }
+ },
+ {
+  "buyer_id": "B06",
+  "cluster_id": "C01",
+  "display_name": "Hà (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.13,
+  "p_meal_plan": 0.29,
+  "p_pickup": 0.91,
+  "p_same_day": 0.05,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "phở",
+    "bún"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B07",
+  "cluster_id": "C01",
+  "display_name": "Hải (giả lập)",
+  "lunch_budget_vnd": 35000,
+  "p_golden_hour": 0.48,
+  "p_meal_plan": 0.17,
+  "p_pickup": 0.85,
+  "p_same_day": 0.07,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B08",
+  "cluster_id": "C01",
+  "display_name": "Hạnh (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.46,
+  "p_meal_plan": 0.42,
+  "p_pickup": 0.95,
+  "p_same_day": 0.17,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "bún",
+    "xôi",
+    "trà sữa",
+    "gà"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B09",
+  "cluster_id": "C01",
+  "display_name": "Hiếu (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.12,
+  "p_meal_plan": 0.27,
+  "p_pickup": 0.94,
+  "p_same_day": 0.09,
+  "prefs": {
+   "allergens": [
+    "dau_phong"
+   ],
+   "likes": [
+    "phở",
+    "bún",
+    "gà",
+    "bò"
+   ],
+   "not_spicy": true,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B10",
+  "cluster_id": "C01",
+  "display_name": "Hoa (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.49,
+  "p_meal_plan": 0.43,
+  "p_pickup": 0.89,
+  "p_same_day": 0.24,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "gà",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B11",
+  "cluster_id": "C01",
+  "display_name": "Huy (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.18,
+  "p_meal_plan": 0.35,
+  "p_pickup": 0.88,
+  "p_same_day": 0.1,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "phở",
+    "bánh mì"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B12",
+  "cluster_id": "C01",
+  "display_name": "Khánh (giả lập)",
+  "lunch_budget_vnd": 35000,
+  "p_golden_hour": 0.45,
+  "p_meal_plan": 0.19,
+  "p_pickup": 0.9,
+  "p_same_day": 0.22,
+  "prefs": {
+   "allergens": [
+    "dau_phong"
+   ],
+   "likes": [
+    "cơm",
+    "phở"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B13",
+  "cluster_id": "C01",
+  "display_name": "Khoa (giả lập)",
+  "lunch_budget_vnd": 35000,
+  "p_golden_hour": 0.47,
+  "p_meal_plan": 0.28,
+  "p_pickup": 0.94,
+  "p_same_day": 0.06,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún"
+   ],
+   "not_spicy": false,
+   "vegetarian": true
+  }
+ },
+ {
+  "buyer_id": "B14",
+  "cluster_id": "C01",
+  "display_name": "Lan (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.48,
+  "p_meal_plan": 0.42,
+  "p_pickup": 0.95,
+  "p_same_day": 0.2,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "phở",
+    "bún",
+    "xôi",
+    "gà",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B15",
+  "cluster_id": "C01",
+  "display_name": "Linh (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.38,
+  "p_meal_plan": 0.28,
+  "p_pickup": 0.88,
+  "p_same_day": 0.06,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún",
+    "bánh mì",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B16",
+  "cluster_id": "C01",
+  "display_name": "Long (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.23,
+  "p_meal_plan": 0.33,
+  "p_pickup": 0.97,
+  "p_same_day": 0.13,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bánh mì",
+    "xôi"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B17",
+  "cluster_id": "C01",
+  "display_name": "Mai (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.28,
+  "p_meal_plan": 0.24,
+  "p_pickup": 0.91,
+  "p_same_day": 0.15,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún",
+    "xôi"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B18",
+  "cluster_id": "C01",
+  "display_name": "My (giả lập)",
+  "lunch_budget_vnd": 40000,
+  "p_golden_hour": 0.47,
+  "p_meal_plan": 0.18,
+  "p_pickup": 0.95,
+  "p_same_day": 0.09,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "phở",
+    "bún",
+    "xôi",
+    "trà sữa",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B19",
+  "cluster_id": "C01",
+  "display_name": "Nam (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.23,
+  "p_meal_plan": 0.3,
+  "p_pickup": 0.92,
+  "p_same_day": 0.12,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "phở",
+    "bún"
+   ],
+   "not_spicy": false,
+   "vegetarian": true
+  }
+ },
+ {
+  "buyer_id": "B20",
+  "cluster_id": "C01",
+  "display_name": "Ngân (giả lập)",
+  "lunch_budget_vnd": 40000,
+  "p_golden_hour": 0.29,
+  "p_meal_plan": 0.29,
+  "p_pickup": 0.85,
+  "p_same_day": 0.13,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "phở"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B21",
+  "cluster_id": "C01",
+  "display_name": "Nghĩa (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.12,
+  "p_meal_plan": 0.28,
+  "p_pickup": 0.92,
+  "p_same_day": 0.14,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm"
+   ],
+   "not_spicy": true,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B22",
+  "cluster_id": "C01",
+  "display_name": "Ngọc (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.33,
+  "p_meal_plan": 0.35,
+  "p_pickup": 0.96,
+  "p_same_day": 0.06,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bò"
+   ],
+   "not_spicy": true,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B23",
+  "cluster_id": "C01",
+  "display_name": "Nhi (giả lập)",
+  "lunch_budget_vnd": 35000,
+  "p_golden_hour": 0.41,
+  "p_meal_plan": 0.33,
+  "p_pickup": 0.98,
+  "p_same_day": 0.06,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bánh mì",
+    "trà sữa",
+    "gà",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B24",
+  "cluster_id": "C01",
+  "display_name": "Phong (giả lập)",
+  "lunch_budget_vnd": 40000,
+  "p_golden_hour": 0.17,
+  "p_meal_plan": 0.37,
+  "p_pickup": 0.89,
+  "p_same_day": 0.21,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "trà sữa"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B25",
+  "cluster_id": "C01",
+  "display_name": "Phúc (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.11,
+  "p_meal_plan": 0.29,
+  "p_pickup": 0.92,
+  "p_same_day": 0.11,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "phở",
+    "bánh mì",
+    "xôi",
+    "trà sữa",
+    "gà"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B26",
+  "cluster_id": "C01",
+  "display_name": "Quân (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.43,
+  "p_meal_plan": 0.4,
+  "p_pickup": 0.94,
+  "p_same_day": 0.19,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "trà sữa"
+   ],
+   "not_spicy": true,
+   "vegetarian": true
+  }
+ },
+ {
+  "buyer_id": "B27",
+  "cluster_id": "C01",
+  "display_name": "Quyên (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.36,
+  "p_meal_plan": 0.26,
+  "p_pickup": 0.86,
+  "p_same_day": 0.18,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "phở",
+    "trà sữa",
+    "gà"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B28",
+  "cluster_id": "C01",
+  "display_name": "Sơn (giả lập)",
+  "lunch_budget_vnd": 40000,
+  "p_golden_hour": 0.4,
+  "p_meal_plan": 0.32,
+  "p_pickup": 0.96,
+  "p_same_day": 0.22,
+  "prefs": {
+   "allergens": [
+    "dau_phong"
+   ],
+   "likes": [
+    "trà sữa"
+   ],
+   "not_spicy": true,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B29",
+  "cluster_id": "C01",
+  "display_name": "Tâm (giả lập)",
+  "lunch_budget_vnd": 40000,
+  "p_golden_hour": 0.46,
+  "p_meal_plan": 0.33,
+  "p_pickup": 0.97,
+  "p_same_day": 0.14,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "trà sữa"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B30",
+  "cluster_id": "C01",
+  "display_name": "Thảo (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.24,
+  "p_meal_plan": 0.33,
+  "p_pickup": 0.86,
+  "p_same_day": 0.13,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún",
+    "trà sữa",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B31",
+  "cluster_id": "C01",
+  "display_name": "Thắng (giả lập)",
+  "lunch_budget_vnd": 30000,
+  "p_golden_hour": 0.31,
+  "p_meal_plan": 0.16,
+  "p_pickup": 0.95,
+  "p_same_day": 0.12,
+  "prefs": {
+   "allergens": [
+    "hai_san"
+   ],
+   "likes": [
+    "bánh mì",
+    "bò"
+   ],
+   "not_spicy": true,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B32",
+  "cluster_id": "C01",
+  "display_name": "Thư (giả lập)",
+  "lunch_budget_vnd": 45000,
+  "p_golden_hour": 0.41,
+  "p_meal_plan": 0.32,
+  "p_pickup": 0.92,
+  "p_same_day": 0.14,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún",
+    "gà",
+    "bò"
+   ],
+   "not_spicy": true,
+   "vegetarian": true
+  }
+ },
+ {
+  "buyer_id": "B33",
+  "cluster_id": "C01",
+  "display_name": "Tiến (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.45,
+  "p_meal_plan": 0.43,
+  "p_pickup": 0.96,
+  "p_same_day": 0.16,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "bún",
+    "xôi",
+    "gà"
+   ],
+   "not_spicy": true,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B34",
+  "cluster_id": "C01",
+  "display_name": "Trang (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.17,
+  "p_meal_plan": 0.45,
+  "p_pickup": 0.89,
+  "p_same_day": 0.12,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "bún",
+    "trà sữa"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B35",
+  "cluster_id": "C01",
+  "display_name": "Trí (giả lập)",
+  "lunch_budget_vnd": 40000,
+  "p_golden_hour": 0.45,
+  "p_meal_plan": 0.27,
+  "p_pickup": 0.95,
+  "p_same_day": 0.11,
+  "prefs": {
+   "allergens": [
+    "dau_phong"
+   ],
+   "likes": [
+    "cơm"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B36",
+  "cluster_id": "C01",
+  "display_name": "Trinh (giả lập)",
+  "lunch_budget_vnd": 35000,
+  "p_golden_hour": 0.43,
+  "p_meal_plan": 0.21,
+  "p_pickup": 0.96,
+  "p_same_day": 0.18,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "trà sữa",
+    "bò"
+   ],
+   "not_spicy": true,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B37",
+  "cluster_id": "C01",
+  "display_name": "Tú (giả lập)",
+  "lunch_budget_vnd": 50000,
+  "p_golden_hour": 0.34,
+  "p_meal_plan": 0.3,
+  "p_pickup": 0.88,
+  "p_same_day": 0.12,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún",
+    "gà"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B38",
+  "cluster_id": "C01",
+  "display_name": "Tuấn (giả lập)",
+  "lunch_budget_vnd": 35000,
+  "p_golden_hour": 0.19,
+  "p_meal_plan": 0.4,
+  "p_pickup": 0.89,
+  "p_same_day": 0.13,
+  "prefs": {
+   "allergens": [
+    "hai_san"
+   ],
+   "likes": [
+    "phở",
+    "bánh mì",
+    "xôi"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B39",
+  "cluster_id": "C01",
+  "display_name": "Vy (giả lập)",
+  "lunch_budget_vnd": 35000,
+  "p_golden_hour": 0.42,
+  "p_meal_plan": 0.24,
+  "p_pickup": 0.94,
+  "p_same_day": 0.15,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "cơm",
+    "phở",
+    "xôi",
+    "bò"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ },
+ {
+  "buyer_id": "B40",
+  "cluster_id": "C01",
+  "display_name": "Yến (giả lập)",
+  "lunch_budget_vnd": 40000,
+  "p_golden_hour": 0.4,
+  "p_meal_plan": 0.17,
+  "p_pickup": 0.92,
+  "p_same_day": 0.23,
+  "prefs": {
+   "allergens": [],
+   "likes": [
+    "bún",
+    "gà"
+   ],
+   "not_spicy": false,
+   "vegetarian": false
+  }
+ }
+]

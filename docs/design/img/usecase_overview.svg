@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 830" font-family="Be Vietnam Pro, Inter, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="112" y="58" width="776" height="760" rx="14" fill="#fff" stroke="#A50064" stroke-width="1.6"/>
+<text x="500" y="50" font-size="13" font-weight="800" fill="#A50064" text-anchor="middle">HỆ THỐNG SMARTMARKET AI</text>
+<rect x="300" y="6" width="400" height="24" rx="12" fill="#F4F3F7" stroke="#CFCAD6"/>
+<text x="500" y="22" font-size="10" font-weight="600" fill="#5E5866" text-anchor="middle">⏱ Đồng hồ hệ thống kích hoạt các use case viền nét đứt</text>
+<rect x="122" y="70" width="756" height="186" rx="10" fill="#FDF1E3" stroke="#D97706" stroke-opacity=".45"/>
+<text x="134" y="88" font-size="10.5" font-weight="800" fill="#D97706" text-anchor="start">D · ĐI CHỢ CHUNG</text>
+<text x="279.2" y="88" font-size="9.5" font-weight="600" fill="#5E5866" text-anchor="start">T−1 19:00 → T 06:00</text>
+<rect x="122" y="262" width="756" height="186" rx="10" fill="#EEF7F5" stroke="#168674" stroke-opacity=".45"/>
+<text x="134" y="280" font-size="10.5" font-weight="800" fill="#168674" text-anchor="start">B · ĐẶT TRƯỚC</text>
+<text x="254.6" y="280" font-size="9.5" font-weight="600" fill="#5E5866" text-anchor="start">trước T−1 19:00 → T 13:30</text>
+<rect x="122" y="454" width="756" height="134" rx="10" fill="#FBF3F8" stroke="#A50064" stroke-opacity=".45"/>
+<text x="134" y="472" font-size="10.5" font-weight="800" fill="#A50064" text-anchor="start">A · GIỜ VÀNG</text>
+<text x="246.39999999999998" y="472" font-size="9.5" font-weight="600" fill="#5E5866" text-anchor="start">T 16:00 → T 21:00</text>
+<rect x="122" y="594" width="756" height="216" rx="10" fill="#F4F3F7" stroke="#5E5866" stroke-opacity=".45"/>
+<text x="134" y="612" font-size="10.5" font-weight="800" fill="#5E5866" text-anchor="start">CHUNG</text>
+<text x="189.0" y="612" font-size="9.5" font-weight="600" fill="#5E5866" text-anchor="start">mọi giai đoạn</text>
+<g stroke="#9C95A3" stroke-width="1.1">
+<line x1="70" y1="173" x2="378" y2="182"/>
+<line x1="70" y1="173" x2="378" y2="234"/>
+<line x1="930" y1="421" x2="877" y2="130"/>
+<line x1="930" y1="421" x2="877" y2="182"/>
+<line x1="930" y1="421" x2="877" y2="234"/>
+<line x1="70" y1="461" x2="123" y2="320"/>
+<line x1="70" y1="461" x2="123" y2="372"/>
+<line x1="70" y1="461" x2="123" y2="424"/>
+<line x1="930" y1="421" x2="877" y2="320"/>
+<line x1="930" y1="421" x2="877" y2="372"/>
+<line x1="70" y1="461" x2="123" y2="510"/>
+<line x1="70" y1="461" x2="123" y2="562"/>
+<line x1="930" y1="421" x2="877" y2="510"/>
+<line x1="930" y1="421" x2="877" y2="562"/>
+<line x1="70" y1="461" x2="123" y2="650"/>
+<line x1="70" y1="719" x2="123" y2="702"/>
+<line x1="70" y1="719" x2="123" y2="754"/>
+<line x1="930" y1="421" x2="877" y2="650"/>
+<line x1="930" y1="421" x2="877" y2="702"/>
+</g>
+<ellipse cx="500" cy="130" rx="122" ry="21" fill="#fff" stroke="#5E5866" stroke-opacity=".55" stroke-dasharray="5 3"/>
+<text x="500" y="128" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Khóa suất đặt trước ngày T</text>
+<text x="500" y="142" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-S01 · ⏱</text>
+<ellipse cx="500" cy="182" rx="122" ry="21" fill="#fff" stroke="#5E5866" stroke-opacity=".55" stroke-dasharray="5 3"/>
+<text x="492" y="180" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Chốt gom đơn &amp; tối ưu</text>
+<text x="492" y="194" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-S02 · ⏱</text>
+<circle cx="609" cy="182" r="7" fill="#D97706"/><text x="609" y="185" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">T</text>
+<ellipse cx="500" cy="234" rx="122" ry="21" fill="#fff" stroke="#5E5866" stroke-opacity=".55" stroke-dasharray="5 3"/>
+<text x="500" y="232" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Nhận hàng, tạo lô nguyên liệu</text>
+<text x="500" y="246" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-S03 · ⏱</text>
+<ellipse cx="755" cy="130" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="747" y="128" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Cập nhật tồn nguyên liệu (câu nói)</text>
+<text x="747" y="142" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M01</text>
+<circle cx="864" cy="130" r="7" fill="#A50064"/><text x="864" y="133" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">H</text>
+<ellipse cx="755" cy="182" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="747" y="180" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Xác nhận nhu cầu nguyên liệu</text>
+<text x="747" y="194" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M03</text>
+<circle cx="864" cy="182" r="7" fill="#D97706"/><text x="864" y="185" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">T</text><circle cx="848" cy="182" r="7" fill="#2563EB"/><text x="848" y="185" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">D</text>
+<ellipse cx="755" cy="234" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="747" y="232" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Xem kết quả gom đơn &amp; tiết kiệm</text>
+<text x="747" y="246" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M04</text>
+<circle cx="864" cy="234" r="7" fill="#D97706"/><text x="864" y="237" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">T</text>
+<ellipse cx="245" cy="320" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="237" y="318" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Lập gói bữa trưa (câu nói)</text>
+<text x="237" y="332" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-B01</text>
+<circle cx="354" cy="320" r="7" fill="#D97706"/><text x="354" y="323" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">T</text><circle cx="338" cy="320" r="7" fill="#168674"/><text x="338" y="323" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">G</text><circle cx="322" cy="320" r="7" fill="#A50064"/><text x="322" y="323" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">H</text>
+<ellipse cx="245" cy="372" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="245" y="370" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Sửa / hủy suất trước giờ khóa</text>
+<text x="245" y="384" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-B02</text>
+<ellipse cx="245" cy="424" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="237" y="422" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Đặt trước trong ngày</text>
+<text x="237" y="436" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-B03</text>
+<circle cx="354" cy="424" r="7" fill="#168674"/><text x="354" y="427" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">G</text><circle cx="338" cy="424" r="7" fill="#A50064"/><text x="338" y="427" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">H</text>
+<ellipse cx="500" cy="372" rx="122" ry="21" fill="#fff" stroke="#5E5866" stroke-opacity=".55" stroke-dasharray="5 3"/>
+<text x="500" y="370" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Xử lý không đến lấy (13:30)</text>
+<text x="500" y="384" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-S04 · ⏱</text>
+<ellipse cx="755" cy="320" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="747" y="318" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Duyệt kế hoạch nấu</text>
+<text x="747" y="332" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M05</text>
+<circle cx="864" cy="320" r="7" fill="#D97706"/><text x="864" y="323" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">T</text><circle cx="848" cy="320" r="7" fill="#2563EB"/><text x="848" y="323" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">D</text>
+<ellipse cx="755" cy="372" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="755" y="370" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Xác nhận lấy món bằng mã (B, A)</text>
+<text x="755" y="384" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M06</text>
+<ellipse cx="245" cy="510" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="237" y="508" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Tìm món giờ vàng (câu nói)</text>
+<text x="237" y="522" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-B04</text>
+<circle cx="354" cy="510" r="7" fill="#D97706"/><text x="354" y="513" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">T</text><circle cx="338" cy="510" r="7" fill="#168674"/><text x="338" y="513" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">G</text><circle cx="322" cy="510" r="7" fill="#A50064"/><text x="322" y="513" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">H</text>
+<ellipse cx="245" cy="562" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="245" y="560" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Đặt giữ suất giờ vàng</text>
+<text x="245" y="574" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-B05</text>
+<ellipse cx="500" cy="536" rx="122" ry="21" fill="#fff" stroke="#5E5866" stroke-opacity=".55" stroke-dasharray="5 3"/>
+<text x="500" y="534" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Hết hạn giữ chỗ (30 phút)</text>
+<text x="500" y="548" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-S05 · ⏱</text>
+<ellipse cx="755" cy="510" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="747" y="508" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Báo suất đang có (câu nói)</text>
+<text x="747" y="522" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M07</text>
+<circle cx="864" cy="510" r="7" fill="#A50064"/><text x="864" y="513" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">H</text>
+<ellipse cx="755" cy="562" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="747" y="560" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Duyệt &amp; đăng giờ vàng</text>
+<text x="747" y="574" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M08</text>
+<circle cx="864" cy="562" r="7" fill="#D97706"/><text x="864" y="565" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">T</text><circle cx="848" cy="562" r="7" fill="#2563EB"/><text x="848" y="565" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">D</text>
+<ellipse cx="245" cy="650" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="245" y="648" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Xem đơn, mã lấy món, tiết kiệm</text>
+<text x="245" y="662" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-B06</text>
+<ellipse cx="245" cy="702" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="245" y="700" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Bắt đầu / đặt lại phiên</text>
+<text x="245" y="714" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-C01</text>
+<ellipse cx="245" cy="754" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="245" y="752" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Tua đồng hồ mô phỏng</text>
+<text x="245" y="766" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-C02</text>
+<ellipse cx="500" cy="702" rx="122" ry="21" fill="#fff" stroke="#5E5866" stroke-opacity=".55" stroke-dasharray="5 3"/>
+<text x="500" y="700" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Đóng ngày (tổng kết tạm)</text>
+<text x="500" y="714" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-S06 · ⏱</text>
+<ellipse cx="755" cy="650" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="755" y="648" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Cài đặt món &amp; giá</text>
+<text x="755" y="662" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M02</text>
+<ellipse cx="755" cy="702" rx="122" ry="21" fill="#fff" stroke="#1F1A24" stroke-opacity=".55"/>
+<text x="747" y="700" font-size="10.4" font-weight="700" fill="#1F1A24" text-anchor="middle">Tổng kết &amp; đối soát (câu nói)</text>
+<text x="747" y="714" font-size="8.6" font-weight="500" fill="#5E5866" text-anchor="middle">UC-M09</text>
+<circle cx="864" cy="702" r="7" fill="#A50064"/><text x="864" y="705" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">H</text>
+<g stroke="#D97706" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="52" cy="152" r="10" fill="#fff"/><line x1="52" y1="162" x2="52" y2="190"/><line x1="37" y1="173" x2="67" y2="173"/><line x1="52" y1="190" x2="41" y2="209"/><line x1="52" y1="190" x2="63" y2="209"/></g><text x="52" y="225" font-size="11.5" font-weight="800" fill="#D97706" text-anchor="middle">Nhà cung cấp</text><text x="52" y="238" font-size="9" font-weight="400" fill="#5E5866" text-anchor="middle">(mô phỏng)</text>
+<g stroke="#168674" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="52" cy="440" r="10" fill="#fff"/><line x1="52" y1="450" x2="52" y2="478"/><line x1="37" y1="461" x2="67" y2="461"/><line x1="52" y1="478" x2="41" y2="497"/><line x1="52" y1="478" x2="63" y2="497"/></g><text x="52" y="513" font-size="11.5" font-weight="800" fill="#168674" text-anchor="middle">Người mua</text><text x="52" y="526" font-size="9" font-weight="400" fill="#5E5866" text-anchor="middle">sinh viên,</text><text x="52" y="538" font-size="9" font-weight="400" fill="#5E5866" text-anchor="middle">văn phòng</text>
+<g stroke="#5E5866" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="52" cy="698" r="10" fill="#fff"/><line x1="52" y1="708" x2="52" y2="736"/><line x1="37" y1="719" x2="67" y2="719"/><line x1="52" y1="736" x2="41" y2="755"/><line x1="52" y1="736" x2="63" y2="755"/></g><text x="52" y="771" font-size="11.5" font-weight="800" fill="#5E5866" text-anchor="middle">Giám khảo</text>
+<g stroke="#A50064" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="948" cy="400" r="10" fill="#fff"/><line x1="948" y1="410" x2="948" y2="438"/><line x1="933" y1="421" x2="963" y2="421"/><line x1="948" y1="438" x2="937" y2="457"/><line x1="948" y1="438" x2="959" y2="457"/></g><text x="948" y="473" font-size="11.5" font-weight="800" fill="#A50064" text-anchor="middle">Quán</text><text x="948" y="486" font-size="9" font-weight="400" fill="#5E5866" text-anchor="middle">tiểu thương</text><text x="948" y="498" font-size="9" font-weight="400" fill="#5E5866" text-anchor="middle">F&amp;B</text>
+</svg>

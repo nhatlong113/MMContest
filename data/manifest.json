@@ -1,0 +1,26 @@
+{
+ "dataset_version": "62aeba12df38adf5",
+ "seed": 20261210,
+ "synthetic": true,
+ "counts": {
+  "clusters": 1,
+  "merchants": 8,
+  "menu_items": 40,
+  "ingredients": 24,
+  "recipes": 125,
+  "suppliers": 3,
+  "supplier_offers": 48,
+  "supplier_price_tiers": 96,
+  "calendar_features": 132,
+  "hourly_profiles": 55,
+  "hold_policy": 5,
+  "sales_history": 9600,
+  "sim_truth_demand": 440,
+  "sim_truth_params": 40,
+  "synthetic_buyers": 40,
+  "gh_demand_params": 40,
+  "seed_preorders": 85,
+  "same_day_rates": 40,
+  "seed_lots": 42
+ }
+}

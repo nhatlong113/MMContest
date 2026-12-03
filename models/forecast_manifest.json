@@ -1,0 +1,140 @@
+{
+ "name": "d1_walk_in",
+ "model_version": "d1-cbmq-20261208-362f6187",
+ "dataset_version": "62aeba12df38adf5",
+ "trained_until_date": "2026-12-08",
+ "synthetic": true,
+ "selected_method": "catboost_global",
+ "selection_rule": "catboost_global if its test P50 MAE < moving_avg test P50 MAE",
+ "feature_names": [
+  "merchant_id",
+  "item_id",
+  "category",
+  "dow",
+  "is_weekend",
+  "is_holiday",
+  "rain_forecast",
+  "list_price",
+  "lag_2",
+  "lag_7",
+  "lag_14",
+  "rmean_7",
+  "rmean_28",
+  "rstd_7",
+  "stockout_rate_14",
+  "preorder_locked_T"
+ ],
+ "cat_features": [
+  "merchant_id",
+  "item_id",
+  "category"
+ ],
+ "quantile_levels": [
+  0.1,
+  0.5,
+  0.75,
+  0.9
+ ],
+ "params": {
+  "loss_function": "MultiQuantile:alpha=0.1,0.5,0.75,0.9",
+  "eval_metric": "MultiQuantile:alpha=0.1,0.5,0.75,0.9",
+  "iterations": 303,
+  "learning_rate": 0.03,
+  "depth": 5,
+  "l2_leaf_reg": 5.0,
+  "random_seed": 20261210,
+  "thread_count": 2
+ },
+ "best_iteration_on_validation": 302,
+ "split": {
+  "method": "time-ordered by date, 70/15/15",
+  "train": [
+   "2026-08-26",
+   "2026-11-06"
+  ],
+  "validation": [
+   "2026-11-07",
+   "2026-11-21"
+  ],
+  "test": [
+   "2026-11-22",
+   "2026-12-08"
+  ],
+  "rows": {
+   "train": 2920,
+   "validation": 600,
+   "test": 680
+  }
+ },
+ "metrics": {
+  "note": "test split, model fit on train and early-stopped on validation; synthetic data; labels of sold-out days are re-estimated (observed_days = days without stock-out)",
+  "catboost_global": {
+   "all": {
+    "n": 680,
+    "mae_p50": 5.5485,
+    "wape_p50": 0.3178,
+    "bias_p50": -0.0515,
+    "coverage_p10_p90": 0.8103,
+    "mean_pinball_loss": 1.903
+   },
+   "observed_days": {
+    "n": 450,
+    "mae_p50": 4.5556,
+    "wape_p50": 0.3402,
+    "bias_p50": 3.56,
+    "coverage_p10_p90": 0.82,
+    "mean_pinball_loss": 1.6795
+   }
+  },
+  "moving_avg": {
+   "all": {
+    "n": 680,
+    "mae_p50": 6.5221,
+    "wape_p50": 0.3736,
+    "bias_p50": -0.8279,
+    "coverage_p10_p90": 0.8426,
+    "mean_pinball_loss": 2.2438
+   },
+   "observed_days": {
+    "n": 450,
+    "mae_p50": 5.1178,
+    "wape_p50": 0.3822,
+    "bias_p50": 2.8289,
+    "coverage_p10_p90": 0.8867,
+    "mean_pinball_loss": 1.8633
+   }
+  },
+  "d2_poisson_ma": {
+   "n": 680,
+   "mae_p50": 0.7809,
+   "wape_p50": 0.7575,
+   "bias_p50": -0.1044,
+   "coverage_p10_p90": 0.9191,
+   "mean_pinball_loss": 0.2815
+  }
+ },
+ "deployed_model": "refit on train+validation+test with best_iteration+1 trees",
+ "feature_importance": {
+  "merchant_id": 2.13,
+  "item_id": 5.04,
+  "category": 2.78,
+  "dow": 8.98,
+  "is_weekend": 9.67,
+  "is_holiday": 4.55,
+  "rain_forecast": 2.12,
+  "list_price": 1.79,
+  "lag_2": 1.57,
+  "lag_7": 3.31,
+  "lag_14": 3.47,
+  "rmean_7": 13.66,
+  "rmean_28": 34.36,
+  "rstd_7": 3.06,
+  "stockout_rate_14": 2.09,
+  "preorder_locked_T": 1.4
+ },
+ "artifact": {
+  "file": "forecast.cbm",
+  "sha256": "362f61870e319c4f876bd4303a75f7c7411f21c67085e99c73bfa60474be8757",
+  "size_bytes": 455300
+ }
+}

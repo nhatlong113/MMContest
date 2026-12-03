@@ -1,0 +1,202 @@
+[
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0101"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0102"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0103"
+ },
+ {
+  "beta": 2.31,
+  "is_assumption": true,
+  "item_id": "I0104"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0105"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0201"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0202"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0203"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0204"
+ },
+ {
+  "beta": 2.07,
+  "is_assumption": true,
+  "item_id": "I0205"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0301"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0302"
+ },
+ {
+  "beta": 2.31,
+  "is_assumption": true,
+  "item_id": "I0303"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0304"
+ },
+ {
+  "beta": 2.31,
+  "is_assumption": true,
+  "item_id": "I0305"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0401"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0402"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0403"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0404"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0405"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0501"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0502"
+ },
+ {
+  "beta": 3.69,
+  "is_assumption": true,
+  "item_id": "I0503"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0504"
+ },
+ {
+  "beta": 2.98,
+  "is_assumption": true,
+  "item_id": "I0505"
+ },
+ {
+  "beta": 2.26,
+  "is_assumption": true,
+  "item_id": "I0601"
+ },
+ {
+  "beta": 2.31,
+  "is_assumption": true,
+  "item_id": "I0602"
+ },
+ {
+  "beta": 2.83,
+  "is_assumption": true,
+  "item_id": "I0603"
+ },
+ {
+  "beta": 2.57,
+  "is_assumption": true,
+  "item_id": "I0604"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0605"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0701"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0702"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0703"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0704"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0705"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0801"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0802"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0803"
+ },
+ {
+  "beta": 4.1,
+  "is_assumption": true,
+  "item_id": "I0804"
+ },
+ {
+  "beta": 2.87,
+  "is_assumption": true,
+  "item_id": "I0805"
+ }
+]

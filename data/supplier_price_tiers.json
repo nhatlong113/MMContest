@@ -1,0 +1,578 @@
+[
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G01",
+  "price_per_pack_vnd": 209000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G01",
+  "price_per_pack_vnd": 194000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G01",
+  "price_per_pack_vnd": 180000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G01",
+  "price_per_pack_vnd": 2900,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G02",
+  "price_per_pack_vnd": 152000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G02",
+  "price_per_pack_vnd": 141000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G02",
+  "price_per_pack_vnd": 131000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G02",
+  "price_per_pack_vnd": 20800,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G03",
+  "price_per_pack_vnd": 133000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G03",
+  "price_per_pack_vnd": 123000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G03",
+  "price_per_pack_vnd": 115000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G03",
+  "price_per_pack_vnd": 18200,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G04",
+  "price_per_pack_vnd": 90000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G04",
+  "price_per_pack_vnd": 84000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G04",
+  "price_per_pack_vnd": 78000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G04",
+  "price_per_pack_vnd": 12400,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G05",
+  "price_per_pack_vnd": 247000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G05",
+  "price_per_pack_vnd": 229000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G05",
+  "price_per_pack_vnd": 213000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G05",
+  "price_per_pack_vnd": 33800,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G06",
+  "price_per_pack_vnd": 100000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G06",
+  "price_per_pack_vnd": 92000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G06",
+  "price_per_pack_vnd": 86000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G06",
+  "price_per_pack_vnd": 4600,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G07",
+  "price_per_pack_vnd": 28000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G07",
+  "price_per_pack_vnd": 26000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G07",
+  "price_per_pack_vnd": 25000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G07",
+  "price_per_pack_vnd": 3900,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G08",
+  "price_per_pack_vnd": 33000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G08",
+  "price_per_pack_vnd": 31000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G08",
+  "price_per_pack_vnd": 29000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G08",
+  "price_per_pack_vnd": 4600,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G09",
+  "price_per_pack_vnd": 24000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G09",
+  "price_per_pack_vnd": 22000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G09",
+  "price_per_pack_vnd": 20000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G09",
+  "price_per_pack_vnd": 3300,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G10",
+  "price_per_pack_vnd": 19000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G10",
+  "price_per_pack_vnd": 18000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G10",
+  "price_per_pack_vnd": 16000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G10",
+  "price_per_pack_vnd": 2600,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G11",
+  "price_per_pack_vnd": 86000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G11",
+  "price_per_pack_vnd": 79000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G11",
+  "price_per_pack_vnd": 74000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G11",
+  "price_per_pack_vnd": 3900,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G12",
+  "price_per_pack_vnd": 304000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G12",
+  "price_per_pack_vnd": 282000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G12",
+  "price_per_pack_vnd": 262000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G12",
+  "price_per_pack_vnd": 4200,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G13",
+  "price_per_pack_vnd": 57000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G13",
+  "price_per_pack_vnd": 53000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G13",
+  "price_per_pack_vnd": 49000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G13",
+  "price_per_pack_vnd": 7800,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G14",
+  "price_per_pack_vnd": 171000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G14",
+  "price_per_pack_vnd": 158000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G14",
+  "price_per_pack_vnd": 148000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G14",
+  "price_per_pack_vnd": 23400,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G15",
+  "price_per_pack_vnd": 142000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G15",
+  "price_per_pack_vnd": 132000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G15",
+  "price_per_pack_vnd": 123000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G15",
+  "price_per_pack_vnd": 19500,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G16",
+  "price_per_pack_vnd": 24000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G16",
+  "price_per_pack_vnd": 22000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G16",
+  "price_per_pack_vnd": 20000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G16",
+  "price_per_pack_vnd": 3300,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G17",
+  "price_per_pack_vnd": 285000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G17",
+  "price_per_pack_vnd": 264000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G17",
+  "price_per_pack_vnd": 246000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G17",
+  "price_per_pack_vnd": 39000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G18",
+  "price_per_pack_vnd": 66000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G18",
+  "price_per_pack_vnd": 62000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G18",
+  "price_per_pack_vnd": 57000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G18",
+  "price_per_pack_vnd": 9100,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G19",
+  "price_per_pack_vnd": 57000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G19",
+  "price_per_pack_vnd": 53000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G19",
+  "price_per_pack_vnd": 49000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G19",
+  "price_per_pack_vnd": 7800,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G20",
+  "price_per_pack_vnd": 209000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G20",
+  "price_per_pack_vnd": 194000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G20",
+  "price_per_pack_vnd": 180000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G20",
+  "price_per_pack_vnd": 2900,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G21",
+  "price_per_pack_vnd": 266000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G21",
+  "price_per_pack_vnd": 246000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G21",
+  "price_per_pack_vnd": 230000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G21",
+  "price_per_pack_vnd": 36400,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G22",
+  "price_per_pack_vnd": 66000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G22",
+  "price_per_pack_vnd": 62000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G22",
+  "price_per_pack_vnd": 57000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G22",
+  "price_per_pack_vnd": 9100,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S02-G23",
+  "price_per_pack_vnd": 76000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S02-G23",
+  "price_per_pack_vnd": 70000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S02-G23",
+  "price_per_pack_vnd": 66000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G23",
+  "price_per_pack_vnd": 10400,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 2,
+  "offer_id": "S01-G24",
+  "price_per_pack_vnd": 209000,
+  "tier_no": 1
+ },
+ {
+  "min_packs": 6,
+  "offer_id": "S01-G24",
+  "price_per_pack_vnd": 194000,
+  "tier_no": 2
+ },
+ {
+  "min_packs": 15,
+  "offer_id": "S01-G24",
+  "price_per_pack_vnd": 180000,
+  "tier_no": 3
+ },
+ {
+  "min_packs": 1,
+  "offer_id": "RETAIL-G24",
+  "price_per_pack_vnd": 28600,
+  "tier_no": 1
+ }
+]

@@ -1,0 +1,627 @@
+[
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0101",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G02",
+  "item_id": "I0101",
+  "qty_per_portion": 150
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0101",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0102",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G03",
+  "item_id": "I0102",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G06",
+  "item_id": "I0102",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0102",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0103",
+  "qty_per_portion": 200
+ },
+ {
+  "ingredient_id": "G02",
+  "item_id": "I0103",
+  "qty_per_portion": 150
+ },
+ {
+  "ingredient_id": "G03",
+  "item_id": "I0103",
+  "qty_per_portion": 50
+ },
+ {
+  "ingredient_id": "G06",
+  "item_id": "I0103",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0103",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0104",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0104",
+  "qty_per_portion": 200
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0104",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0105",
+  "qty_per_portion": 80
+ },
+ {
+  "ingredient_id": "G13",
+  "item_id": "I0105",
+  "qty_per_portion": 50
+ },
+ {
+  "ingredient_id": "G09",
+  "item_id": "I0201",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G05",
+  "item_id": "I0201",
+  "qty_per_portion": 90
+ },
+ {
+  "ingredient_id": "G13",
+  "item_id": "I0201",
+  "qty_per_portion": 150
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0201",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G09",
+  "item_id": "I0202",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0202",
+  "qty_per_portion": 110
+ },
+ {
+  "ingredient_id": "G13",
+  "item_id": "I0202",
+  "qty_per_portion": 150
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0202",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G09",
+  "item_id": "I0203",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G05",
+  "item_id": "I0203",
+  "qty_per_portion": 70
+ },
+ {
+  "ingredient_id": "G13",
+  "item_id": "I0203",
+  "qty_per_portion": 150
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0203",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G09",
+  "item_id": "I0204",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G23",
+  "item_id": "I0204",
+  "qty_per_portion": 100
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0204",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0204",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G09",
+  "item_id": "I0205",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G05",
+  "item_id": "I0205",
+  "qty_per_portion": 100
+ },
+ {
+  "ingredient_id": "G13",
+  "item_id": "I0205",
+  "qty_per_portion": 150
+ },
+ {
+  "ingredient_id": "G22",
+  "item_id": "I0205",
+  "qty_per_portion": 10
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0301",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0301",
+  "qty_per_portion": 220
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0301",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0302",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0302",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0302",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0303",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0303",
+  "qty_per_portion": 220
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0304",
+  "qty_per_portion": 220
+ },
+ {
+  "ingredient_id": "G06",
+  "item_id": "I0304",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G24",
+  "item_id": "I0304",
+  "qty_per_portion": 40
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0305",
+  "qty_per_portion": 160
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0305",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G11",
+  "item_id": "I0401",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G14",
+  "item_id": "I0401",
+  "qty_per_portion": 40
+ },
+ {
+  "ingredient_id": "G15",
+  "item_id": "I0401",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G16",
+  "item_id": "I0401",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G11",
+  "item_id": "I0402",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G06",
+  "item_id": "I0402",
+  "qty_per_portion": 2
+ },
+ {
+  "ingredient_id": "G16",
+  "item_id": "I0402",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G11",
+  "item_id": "I0403",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G03",
+  "item_id": "I0403",
+  "qty_per_portion": 70
+ },
+ {
+  "ingredient_id": "G16",
+  "item_id": "I0403",
+  "qty_per_portion": 15
+ },
+ {
+  "ingredient_id": "G11",
+  "item_id": "I0404",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0404",
+  "qty_per_portion": 70
+ },
+ {
+  "ingredient_id": "G16",
+  "item_id": "I0404",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G11",
+  "item_id": "I0405",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0405",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G23",
+  "item_id": "I0405",
+  "qty_per_portion": 40
+ },
+ {
+  "ingredient_id": "G12",
+  "item_id": "I0501",
+  "qty_per_portion": 160
+ },
+ {
+  "ingredient_id": "G24",
+  "item_id": "I0501",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G14",
+  "item_id": "I0501",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G06",
+  "item_id": "I0501",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G12",
+  "item_id": "I0502",
+  "qty_per_portion": 160
+ },
+ {
+  "ingredient_id": "G04",
+  "item_id": "I0502",
+  "qty_per_portion": 80
+ },
+ {
+  "ingredient_id": "G12",
+  "item_id": "I0503",
+  "qty_per_portion": 160
+ },
+ {
+  "ingredient_id": "G22",
+  "item_id": "I0503",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G12",
+  "item_id": "I0504",
+  "qty_per_portion": 160
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0504",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G12",
+  "item_id": "I0505",
+  "qty_per_portion": 160
+ },
+ {
+  "ingredient_id": "G03",
+  "item_id": "I0505",
+  "qty_per_portion": 80
+ },
+ {
+  "ingredient_id": "G06",
+  "item_id": "I0505",
+  "qty_per_portion": 1
+ },
+ {
+  "ingredient_id": "G10",
+  "item_id": "I0601",
+  "qty_per_portion": 200
+ },
+ {
+  "ingredient_id": "G05",
+  "item_id": "I0601",
+  "qty_per_portion": 90
+ },
+ {
+  "ingredient_id": "G13",
+  "item_id": "I0601",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0601",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G10",
+  "item_id": "I0602",
+  "qty_per_portion": 200
+ },
+ {
+  "ingredient_id": "G05",
+  "item_id": "I0602",
+  "qty_per_portion": 70
+ },
+ {
+  "ingredient_id": "G13",
+  "item_id": "I0602",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0602",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G10",
+  "item_id": "I0603",
+  "qty_per_portion": 200
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0603",
+  "qty_per_portion": 40
+ },
+ {
+  "ingredient_id": "G21",
+  "item_id": "I0603",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0603",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G10",
+  "item_id": "I0604",
+  "qty_per_portion": 200
+ },
+ {
+  "ingredient_id": "G03",
+  "item_id": "I0604",
+  "qty_per_portion": 120
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0604",
+  "qty_per_portion": 50
+ },
+ {
+  "ingredient_id": "G22",
+  "item_id": "I0604",
+  "qty_per_portion": 10
+ },
+ {
+  "ingredient_id": "G10",
+  "item_id": "I0605",
+  "qty_per_portion": 200
+ },
+ {
+  "ingredient_id": "G23",
+  "item_id": "I0605",
+  "qty_per_portion": 80
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0605",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G17",
+  "item_id": "I0701",
+  "qty_per_portion": 8
+ },
+ {
+  "ingredient_id": "G18",
+  "item_id": "I0701",
+  "qty_per_portion": 40
+ },
+ {
+  "ingredient_id": "G19",
+  "item_id": "I0701",
+  "qty_per_portion": 50
+ },
+ {
+  "ingredient_id": "G20",
+  "item_id": "I0701",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G17",
+  "item_id": "I0702",
+  "qty_per_portion": 6
+ },
+ {
+  "ingredient_id": "G20",
+  "item_id": "I0702",
+  "qty_per_portion": 25
+ },
+ {
+  "ingredient_id": "G17",
+  "item_id": "I0703",
+  "qty_per_portion": 5
+ },
+ {
+  "ingredient_id": "G20",
+  "item_id": "I0703",
+  "qty_per_portion": 20
+ },
+ {
+  "ingredient_id": "G18",
+  "item_id": "I0704",
+  "qty_per_portion": 80
+ },
+ {
+  "ingredient_id": "G19",
+  "item_id": "I0704",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G20",
+  "item_id": "I0704",
+  "qty_per_portion": 25
+ },
+ {
+  "ingredient_id": "G17",
+  "item_id": "I0705",
+  "qty_per_portion": 8
+ },
+ {
+  "ingredient_id": "G18",
+  "item_id": "I0705",
+  "qty_per_portion": 40
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0801",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0801",
+  "qty_per_portion": 80
+ },
+ {
+  "ingredient_id": "G23",
+  "item_id": "I0801",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0801",
+  "qty_per_portion": 40
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0802",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0802",
+  "qty_per_portion": 120
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0802",
+  "qty_per_portion": 30
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0803",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G23",
+  "item_id": "I0803",
+  "qty_per_portion": 120
+ },
+ {
+  "ingredient_id": "G23",
+  "item_id": "I0804",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G08",
+  "item_id": "I0804",
+  "qty_per_portion": 60
+ },
+ {
+  "ingredient_id": "G10",
+  "item_id": "I0804",
+  "qty_per_portion": 150
+ },
+ {
+  "ingredient_id": "G01",
+  "item_id": "I0805",
+  "qty_per_portion": 180
+ },
+ {
+  "ingredient_id": "G07",
+  "item_id": "I0805",
+  "qty_per_portion": 120
+ }
+]

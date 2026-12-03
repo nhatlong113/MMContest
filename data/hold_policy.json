@@ -1,0 +1,27 @@
+[
+ {
+  "category": "com",
+  "is_assumption": true,
+  "max_hold_hours": 6
+ },
+ {
+  "category": "bun_pho",
+  "is_assumption": true,
+  "max_hold_hours": 6
+ },
+ {
+  "category": "banh_mi",
+  "is_assumption": true,
+  "max_hold_hours": 6
+ },
+ {
+  "category": "xoi",
+  "is_assumption": true,
+  "max_hold_hours": 6
+ },
+ {
+  "category": "do_uong",
+  "is_assumption": true,
+  "max_hold_hours": 6
+ }
+]

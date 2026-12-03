@@ -1,0 +1,162 @@
+[
+ {
+  "item_id": "I0101",
+  "lambda_same_day": 1.7
+ },
+ {
+  "item_id": "I0102",
+  "lambda_same_day": 1.3
+ },
+ {
+  "item_id": "I0103",
+  "lambda_same_day": 0.9
+ },
+ {
+  "item_id": "I0104",
+  "lambda_same_day": 0.8
+ },
+ {
+  "item_id": "I0105",
+  "lambda_same_day": 0.6
+ },
+ {
+  "item_id": "I0201",
+  "lambda_same_day": 1.5
+ },
+ {
+  "item_id": "I0202",
+  "lambda_same_day": 1.1
+ },
+ {
+  "item_id": "I0203",
+  "lambda_same_day": 0.75
+ },
+ {
+  "item_id": "I0204",
+  "lambda_same_day": 0.4
+ },
+ {
+  "item_id": "I0205",
+  "lambda_same_day": 0.5
+ },
+ {
+  "item_id": "I0301",
+  "lambda_same_day": 1.5
+ },
+ {
+  "item_id": "I0302",
+  "lambda_same_day": 0.9
+ },
+ {
+  "item_id": "I0303",
+  "lambda_same_day": 0.7
+ },
+ {
+  "item_id": "I0304",
+  "lambda_same_day": 0.6
+ },
+ {
+  "item_id": "I0305",
+  "lambda_same_day": 0.45
+ },
+ {
+  "item_id": "I0401",
+  "lambda_same_day": 2.25
+ },
+ {
+  "item_id": "I0402",
+  "lambda_same_day": 1.5
+ },
+ {
+  "item_id": "I0403",
+  "lambda_same_day": 1.1
+ },
+ {
+  "item_id": "I0404",
+  "lambda_same_day": 0.9
+ },
+ {
+  "item_id": "I0405",
+  "lambda_same_day": 0.5
+ },
+ {
+  "item_id": "I0501",
+  "lambda_same_day": 2.0
+ },
+ {
+  "item_id": "I0502",
+  "lambda_same_day": 1.25
+ },
+ {
+  "item_id": "I0503",
+  "lambda_same_day": 0.9
+ },
+ {
+  "item_id": "I0504",
+  "lambda_same_day": 0.75
+ },
+ {
+  "item_id": "I0505",
+  "lambda_same_day": 0.7
+ },
+ {
+  "item_id": "I0601",
+  "lambda_same_day": 1.4
+ },
+ {
+  "item_id": "I0602",
+  "lambda_same_day": 1.1
+ },
+ {
+  "item_id": "I0603",
+  "lambda_same_day": 0.75
+ },
+ {
+  "item_id": "I0604",
+  "lambda_same_day": 1.0
+ },
+ {
+  "item_id": "I0605",
+  "lambda_same_day": 0.4
+ },
+ {
+  "item_id": "I0701",
+  "lambda_same_day": 2.75
+ },
+ {
+  "item_id": "I0702",
+  "lambda_same_day": 1.75
+ },
+ {
+  "item_id": "I0703",
+  "lambda_same_day": 2.0
+ },
+ {
+  "item_id": "I0704",
+  "lambda_same_day": 1.25
+ },
+ {
+  "item_id": "I0705",
+  "lambda_same_day": 0.6
+ },
+ {
+  "item_id": "I0801",
+  "lambda_same_day": 1.1
+ },
+ {
+  "item_id": "I0802",
+  "lambda_same_day": 0.8
+ },
+ {
+  "item_id": "I0803",
+  "lambda_same_day": 0.6
+ },
+ {
+  "item_id": "I0804",
+  "lambda_same_day": 0.45
+ },
+ {
+  "item_id": "I0805",
+  "lambda_same_day": 0.35
+ }
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "expiry_date": "2027-01-06",
+  "ingredient_id": "G01",
+  "merchant_id": "M01",
+  "qty": 7945,
+  "received_date": "2026-12-08",
+  "total_cost_vnd": 174790
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G02",
+  "merchant_id": "M01",
+  "qty": 1274,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 203840
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G03",
+  "merchant_id": "M01",
+  "qty": 249,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 34860
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G04",
+  "merchant_id": "M01",
+  "qty": 372,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 35340
+ },
+ {
+  "expiry_date": "2026-12-15",
+  "ingredient_id": "G06",
+  "merchant_id": "M01",
+  "qty": 14,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 49000
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G13",
+  "merchant_id": "M01",
+  "qty": 82,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 4920
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G04",
+  "merchant_id": "M02",
+  "qty": 219,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 20805
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G05",
+  "merchant_id": "M02",
+  "qty": 711,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 184860
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G07",
+  "merchant_id": "M02",
+  "qty": 82,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 2460
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G13",
+  "merchant_id": "M02",
+  "qty": 1540,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 92400
+ },
+ {
+  "expiry_date": "2027-01-05",
+  "ingredient_id": "G22",
+  "merchant_id": "M02",
+  "qty": 35,
+  "received_date": "2026-12-07",
+  "total_cost_vnd": 2450
+ },
+ {
+  "expiry_date": "2027-01-04",
+  "ingredient_id": "G01",
+  "merchant_id": "M03",
+  "qty": 7232,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 159104
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G04",
+  "merchant_id": "M03",
+  "qty": 1352,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 128440
+ },
+ {
+  "expiry_date": "2026-12-17",
+  "ingredient_id": "G06",
+  "merchant_id": "M03",
+  "qty": 6,
+  "received_date": "2026-12-08",
+  "total_cost_vnd": 21000
+ },
+ {
+  "expiry_date": "2026-12-15",
+  "ingredient_id": "G24",
+  "merchant_id": "M03",
+  "qty": 144,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 31680
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G03",
+  "merchant_id": "M04",
+  "qty": 84,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 11760
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G04",
+  "merchant_id": "M04",
+  "qty": 132,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 12540
+ },
+ {
+  "expiry_date": "2026-12-17",
+  "ingredient_id": "G06",
+  "merchant_id": "M04",
+  "qty": 19,
+  "received_date": "2026-12-08",
+  "total_cost_vnd": 66500
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G07",
+  "merchant_id": "M04",
+  "qty": 71,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 2130
+ },
+ {
+  "expiry_date": "2026-12-11",
+  "ingredient_id": "G14",
+  "merchant_id": "M04",
+  "qty": 1042,
+  "received_date": "2026-12-07",
+  "total_cost_vnd": 187560
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G15",
+  "merchant_id": "M04",
+  "qty": 529,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 79350
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G16",
+  "merchant_id": "M04",
+  "qty": 1170,
+  "received_date": "2026-12-08",
+  "total_cost_vnd": 29250
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G23",
+  "merchant_id": "M04",
+  "qty": 190,
+  "received_date": "2026-12-08",
+  "total_cost_vnd": 15200
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G03",
+  "merchant_id": "M05",
+  "qty": 217,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 30380
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G04",
+  "merchant_id": "M05",
+  "qty": 309,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 29355
+ },
+ {
+  "expiry_date": "2026-12-15",
+  "ingredient_id": "G06",
+  "merchant_id": "M05",
+  "qty": 20,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 70000
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G07",
+  "merchant_id": "M05",
+  "qty": 25,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 750
+ },
+ {
+  "expiry_date": "2027-01-04",
+  "ingredient_id": "G12",
+  "merchant_id": "M05",
+  "qty": 10463,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 334816
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G14",
+  "merchant_id": "M05",
+  "qty": 533,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 95940
+ },
+ {
+  "expiry_date": "2027-01-04",
+  "ingredient_id": "G22",
+  "merchant_id": "M05",
+  "qty": 280,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 19600
+ },
+ {
+  "expiry_date": "2026-12-15",
+  "ingredient_id": "G24",
+  "merchant_id": "M05",
+  "qty": 493,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 108460
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G03",
+  "merchant_id": "M06",
+  "qty": 229,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 32060
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G05",
+  "merchant_id": "M06",
+  "qty": 757,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 196820
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G07",
+  "merchant_id": "M06",
+  "qty": 69,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 2070
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G13",
+  "merchant_id": "M06",
+  "qty": 1788,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 107280
+ },
+ {
+  "expiry_date": "2027-01-04",
+  "ingredient_id": "G22",
+  "merchant_id": "M06",
+  "qty": 113,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 7910
+ },
+ {
+  "expiry_date": "2027-02-05",
+  "ingredient_id": "G17",
+  "merchant_id": "M07",
+  "qty": 444,
+  "received_date": "2026-12-08",
+  "total_cost_vnd": 133200
+ },
+ {
+  "expiry_date": "2027-01-05",
+  "ingredient_id": "G18",
+  "merchant_id": "M07",
+  "qty": 2208,
+  "received_date": "2026-12-07",
+  "total_cost_vnd": 154560
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G19",
+  "merchant_id": "M07",
+  "qty": 582,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 34920
+ },
+ {
+  "expiry_date": "2027-03-05",
+  "ingredient_id": "G20",
+  "merchant_id": "M07",
+  "qty": 1142,
+  "received_date": "2026-12-06",
+  "total_cost_vnd": 25124
+ },
+ {
+  "expiry_date": "2027-01-06",
+  "ingredient_id": "G01",
+  "merchant_id": "M08",
+  "qty": 4340,
+  "received_date": "2026-12-08",
+  "total_cost_vnd": 95480
+ },
+ {
+  "expiry_date": "2026-12-10",
+  "ingredient_id": "G07",
+  "merchant_id": "M08",
+  "qty": 648,
+  "received_date": "2026-12-09",
+  "total_cost_vnd": 19440
+ }
+]

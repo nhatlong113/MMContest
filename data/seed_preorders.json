@@ -1,0 +1,767 @@
+[
+ {
+  "buyer_id": "pre_I0101_1",
+  "item_id": "I0101",
+  "list_price_vnd": 40000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0101_2",
+  "item_id": "I0101",
+  "list_price_vnd": 40000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0101_3",
+  "item_id": "I0101",
+  "list_price_vnd": 40000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0101_4",
+  "item_id": "I0101",
+  "list_price_vnd": 40000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0101_5",
+  "item_id": "I0101",
+  "list_price_vnd": 40000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0102_1",
+  "item_id": "I0102",
+  "list_price_vnd": 35000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0102_2",
+  "item_id": "I0102",
+  "list_price_vnd": 35000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0102_3",
+  "item_id": "I0102",
+  "list_price_vnd": 35000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0102_4",
+  "item_id": "I0102",
+  "list_price_vnd": 35000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0102_5",
+  "item_id": "I0102",
+  "list_price_vnd": 35000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0102_6",
+  "item_id": "I0102",
+  "list_price_vnd": 35000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0103_1",
+  "item_id": "I0103",
+  "list_price_vnd": 50000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 45000
+ },
+ {
+  "buyer_id": "pre_I0103_2",
+  "item_id": "I0103",
+  "list_price_vnd": 50000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 45000
+ },
+ {
+  "buyer_id": "pre_I0104_1",
+  "item_id": "I0104",
+  "list_price_vnd": 38000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0104_2",
+  "item_id": "I0104",
+  "list_price_vnd": 38000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0104_3",
+  "item_id": "I0104",
+  "list_price_vnd": 38000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0104_4",
+  "item_id": "I0104",
+  "list_price_vnd": 38000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0105_1",
+  "item_id": "I0105",
+  "list_price_vnd": 10000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 9000
+ },
+ {
+  "buyer_id": "pre_I0105_2",
+  "item_id": "I0105",
+  "list_price_vnd": 10000,
+  "merchant_id": "M01",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 9000
+ },
+ {
+  "buyer_id": "pre_I0201_1",
+  "item_id": "I0201",
+  "list_price_vnd": 45000,
+  "merchant_id": "M02",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 40000
+ },
+ {
+  "buyer_id": "pre_I0203_1",
+  "item_id": "I0203",
+  "list_price_vnd": 40000,
+  "merchant_id": "M02",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0203_2",
+  "item_id": "I0203",
+  "list_price_vnd": 40000,
+  "merchant_id": "M02",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0204_1",
+  "item_id": "I0204",
+  "list_price_vnd": 35000,
+  "merchant_id": "M02",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0301_1",
+  "item_id": "I0301",
+  "list_price_vnd": 38000,
+  "merchant_id": "M03",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0301_2",
+  "item_id": "I0301",
+  "list_price_vnd": 38000,
+  "merchant_id": "M03",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0302_1",
+  "item_id": "I0302",
+  "list_price_vnd": 35000,
+  "merchant_id": "M03",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 31000
+ },
+ {
+  "buyer_id": "pre_I0303_1",
+  "item_id": "I0303",
+  "list_price_vnd": 40000,
+  "merchant_id": "M03",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0304_1",
+  "item_id": "I0304",
+  "list_price_vnd": 32000,
+  "merchant_id": "M03",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 28000
+ },
+ {
+  "buyer_id": "pre_I0304_2",
+  "item_id": "I0304",
+  "list_price_vnd": 32000,
+  "merchant_id": "M03",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 28000
+ },
+ {
+  "buyer_id": "pre_I0304_3",
+  "item_id": "I0304",
+  "list_price_vnd": 32000,
+  "merchant_id": "M03",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 28000
+ },
+ {
+  "buyer_id": "pre_I0401_1",
+  "item_id": "I0401",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0401_2",
+  "item_id": "I0401",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0401_3",
+  "item_id": "I0401",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0401_4",
+  "item_id": "I0401",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0401_5",
+  "item_id": "I0401",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0401_6",
+  "item_id": "I0401",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0402_1",
+  "item_id": "I0402",
+  "list_price_vnd": 20000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 18000
+ },
+ {
+  "buyer_id": "pre_I0403_1",
+  "item_id": "I0403",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0403_2",
+  "item_id": "I0403",
+  "list_price_vnd": 25000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0405_1",
+  "item_id": "I0405",
+  "list_price_vnd": 20000,
+  "merchant_id": "M04",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 18000
+ },
+ {
+  "buyer_id": "pre_I0501_1",
+  "item_id": "I0501",
+  "list_price_vnd": 25000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0501_2",
+  "item_id": "I0501",
+  "list_price_vnd": 25000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0501_3",
+  "item_id": "I0501",
+  "list_price_vnd": 25000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0501_4",
+  "item_id": "I0501",
+  "list_price_vnd": 25000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0501_5",
+  "item_id": "I0501",
+  "list_price_vnd": 25000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0502_1",
+  "item_id": "I0502",
+  "list_price_vnd": 25000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0502_2",
+  "item_id": "I0502",
+  "list_price_vnd": 25000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 22000
+ },
+ {
+  "buyer_id": "pre_I0503_1",
+  "item_id": "I0503",
+  "list_price_vnd": 15000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 13000
+ },
+ {
+  "buyer_id": "pre_I0503_2",
+  "item_id": "I0503",
+  "list_price_vnd": 15000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 13000
+ },
+ {
+  "buyer_id": "pre_I0504_1",
+  "item_id": "I0504",
+  "list_price_vnd": 15000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 13000
+ },
+ {
+  "buyer_id": "pre_I0504_2",
+  "item_id": "I0504",
+  "list_price_vnd": 15000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 13000
+ },
+ {
+  "buyer_id": "pre_I0504_3",
+  "item_id": "I0504",
+  "list_price_vnd": 15000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 13000
+ },
+ {
+  "buyer_id": "pre_I0505_1",
+  "item_id": "I0505",
+  "list_price_vnd": 30000,
+  "merchant_id": "M05",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0601_1",
+  "item_id": "I0601",
+  "list_price_vnd": 50000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 45000
+ },
+ {
+  "buyer_id": "pre_I0601_2",
+  "item_id": "I0601",
+  "list_price_vnd": 50000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 45000
+ },
+ {
+  "buyer_id": "pre_I0602_1",
+  "item_id": "I0602",
+  "list_price_vnd": 40000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0602_2",
+  "item_id": "I0602",
+  "list_price_vnd": 40000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0602_3",
+  "item_id": "I0602",
+  "list_price_vnd": 40000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0603_1",
+  "item_id": "I0603",
+  "list_price_vnd": 38000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0603_2",
+  "item_id": "I0603",
+  "list_price_vnd": 38000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 34000
+ },
+ {
+  "buyer_id": "pre_I0604_1",
+  "item_id": "I0604",
+  "list_price_vnd": 40000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 36000
+ },
+ {
+  "buyer_id": "pre_I0605_1",
+  "item_id": "I0605",
+  "list_price_vnd": 32000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 28000
+ },
+ {
+  "buyer_id": "pre_I0605_2",
+  "item_id": "I0605",
+  "list_price_vnd": 32000,
+  "merchant_id": "M06",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 28000
+ },
+ {
+  "buyer_id": "pre_I0701_1",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_2",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_3",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_4",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_5",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_6",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_7",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_8",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_9",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_10",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0701_11",
+  "item_id": "I0701",
+  "list_price_vnd": 30000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 27000
+ },
+ {
+  "buyer_id": "pre_I0702_1",
+  "item_id": "I0702",
+  "list_price_vnd": 28000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0702_2",
+  "item_id": "I0702",
+  "list_price_vnd": 28000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0702_3",
+  "item_id": "I0702",
+  "list_price_vnd": 28000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0702_4",
+  "item_id": "I0702",
+  "list_price_vnd": 28000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0703_1",
+  "item_id": "I0703",
+  "list_price_vnd": 15000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 13000
+ },
+ {
+  "buyer_id": "pre_I0704_1",
+  "item_id": "I0704",
+  "list_price_vnd": 32000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 28000
+ },
+ {
+  "buyer_id": "pre_I0705_1",
+  "item_id": "I0705",
+  "list_price_vnd": 28000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0705_2",
+  "item_id": "I0705",
+  "list_price_vnd": 28000,
+  "merchant_id": "M07",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0802_1",
+  "item_id": "I0802",
+  "list_price_vnd": 28000,
+  "merchant_id": "M08",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0802_2",
+  "item_id": "I0802",
+  "list_price_vnd": 28000,
+  "merchant_id": "M08",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ },
+ {
+  "buyer_id": "pre_I0802_3",
+  "item_id": "I0802",
+  "list_price_vnd": 28000,
+  "merchant_id": "M08",
+  "qty": 1,
+  "service_date": "2026-12-10",
+  "unit_price_vnd": 25000
+ }
+]

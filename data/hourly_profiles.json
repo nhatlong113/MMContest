@@ -1,0 +1,277 @@
+[
+ {
+  "category": "com",
+  "hour": 10,
+  "share": 0.06
+ },
+ {
+  "category": "com",
+  "hour": 11,
+  "share": 0.22
+ },
+ {
+  "category": "com",
+  "hour": 12,
+  "share": 0.24
+ },
+ {
+  "category": "com",
+  "hour": 13,
+  "share": 0.12
+ },
+ {
+  "category": "com",
+  "hour": 14,
+  "share": 0.04
+ },
+ {
+  "category": "com",
+  "hour": 15,
+  "share": 0.03
+ },
+ {
+  "category": "com",
+  "hour": 16,
+  "share": 0.05
+ },
+ {
+  "category": "com",
+  "hour": 17,
+  "share": 0.1
+ },
+ {
+  "category": "com",
+  "hour": 18,
+  "share": 0.08
+ },
+ {
+  "category": "com",
+  "hour": 19,
+  "share": 0.04
+ },
+ {
+  "category": "com",
+  "hour": 20,
+  "share": 0.02
+ },
+ {
+  "category": "bun_pho",
+  "hour": 10,
+  "share": 0.1
+ },
+ {
+  "category": "bun_pho",
+  "hour": 11,
+  "share": 0.18
+ },
+ {
+  "category": "bun_pho",
+  "hour": 12,
+  "share": 0.2
+ },
+ {
+  "category": "bun_pho",
+  "hour": 13,
+  "share": 0.1
+ },
+ {
+  "category": "bun_pho",
+  "hour": 14,
+  "share": 0.05
+ },
+ {
+  "category": "bun_pho",
+  "hour": 15,
+  "share": 0.04
+ },
+ {
+  "category": "bun_pho",
+  "hour": 16,
+  "share": 0.06
+ },
+ {
+  "category": "bun_pho",
+  "hour": 17,
+  "share": 0.1
+ },
+ {
+  "category": "bun_pho",
+  "hour": 18,
+  "share": 0.09
+ },
+ {
+  "category": "bun_pho",
+  "hour": 19,
+  "share": 0.05
+ },
+ {
+  "category": "bun_pho",
+  "hour": 20,
+  "share": 0.03
+ },
+ {
+  "category": "banh_mi",
+  "hour": 10,
+  "share": 0.14
+ },
+ {
+  "category": "banh_mi",
+  "hour": 11,
+  "share": 0.18
+ },
+ {
+  "category": "banh_mi",
+  "hour": 12,
+  "share": 0.16
+ },
+ {
+  "category": "banh_mi",
+  "hour": 13,
+  "share": 0.08
+ },
+ {
+  "category": "banh_mi",
+  "hour": 14,
+  "share": 0.06
+ },
+ {
+  "category": "banh_mi",
+  "hour": 15,
+  "share": 0.06
+ },
+ {
+  "category": "banh_mi",
+  "hour": 16,
+  "share": 0.08
+ },
+ {
+  "category": "banh_mi",
+  "hour": 17,
+  "share": 0.1
+ },
+ {
+  "category": "banh_mi",
+  "hour": 18,
+  "share": 0.07
+ },
+ {
+  "category": "banh_mi",
+  "hour": 19,
+  "share": 0.04
+ },
+ {
+  "category": "banh_mi",
+  "hour": 20,
+  "share": 0.03
+ },
+ {
+  "category": "xoi",
+  "hour": 10,
+  "share": 0.18
+ },
+ {
+  "category": "xoi",
+  "hour": 11,
+  "share": 0.2
+ },
+ {
+  "category": "xoi",
+  "hour": 12,
+  "share": 0.16
+ },
+ {
+  "category": "xoi",
+  "hour": 13,
+  "share": 0.08
+ },
+ {
+  "category": "xoi",
+  "hour": 14,
+  "share": 0.05
+ },
+ {
+  "category": "xoi",
+  "hour": 15,
+  "share": 0.05
+ },
+ {
+  "category": "xoi",
+  "hour": 16,
+  "share": 0.07
+ },
+ {
+  "category": "xoi",
+  "hour": 17,
+  "share": 0.09
+ },
+ {
+  "category": "xoi",
+  "hour": 18,
+  "share": 0.06
+ },
+ {
+  "category": "xoi",
+  "hour": 19,
+  "share": 0.04
+ },
+ {
+  "category": "xoi",
+  "hour": 20,
+  "share": 0.02
+ },
+ {
+  "category": "do_uong",
+  "hour": 10,
+  "share": 0.05
+ },
+ {
+  "category": "do_uong",
+  "hour": 11,
+  "share": 0.07
+ },
+ {
+  "category": "do_uong",
+  "hour": 12,
+  "share": 0.09
+ },
+ {
+  "category": "do_uong",
+  "hour": 13,
+  "share": 0.11
+ },
+ {
+  "category": "do_uong",
+  "hour": 14,
+  "share": 0.12
+ },
+ {
+  "category": "do_uong",
+  "hour": 15,
+  "share": 0.12
+ },
+ {
+  "category": "do_uong",
+  "hour": 16,
+  "share": 0.11
+ },
+ {
+  "category": "do_uong",
+  "hour": 17,
+  "share": 0.1
+ },
+ {
+  "category": "do_uong",
+  "hour": 18,
+  "share": 0.09
+ },
+ {
+  "category": "do_uong",
+  "hour": 19,
+  "share": 0.08
+ },
+ {
+  "category": "do_uong",
+  "hour": 20,
+  "share": 0.06
+ }
+]

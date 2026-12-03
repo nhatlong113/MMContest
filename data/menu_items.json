@@ -1,0 +1,742 @@
+[
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 29010,
+  "category": "com",
+  "default_list_price_vnd": 40000,
+  "description": "Cơm tấm với sườn heo nướng than, mỡ hành, nước mắm",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0101",
+  "merchant_id": "M01",
+  "name": "Cơm tấm sườn nướng",
+  "tags": [
+   "cơm",
+   "sườn",
+   "nướng",
+   "cơm tấm"
+  ]
+ },
+ {
+  "allergens": [
+   "trung"
+  ],
+  "bom_cost_ref_vnd": 16910,
+  "category": "com",
+  "default_list_price_vnd": 35000,
+  "description": "Cơm tấm bì, chả trứng hấp, đồ chua",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0102",
+  "merchant_id": "M01",
+  "name": "Cơm tấm bì chả trứng",
+  "tags": [
+   "cơm",
+   "chả",
+   "trứng",
+   "cơm tấm"
+  ]
+ },
+ {
+  "allergens": [
+   "trung"
+  ],
+  "bom_cost_ref_vnd": 39950,
+  "category": "com",
+  "default_list_price_vnd": 50000,
+  "description": "Đĩa cơm tấm đầy đủ sườn, bì, chả",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0103",
+  "merchant_id": "M01",
+  "name": "Cơm tấm sườn bì chả",
+  "tags": [
+   "cơm",
+   "sườn",
+   "chả",
+   "đầy đủ"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 24010,
+  "category": "com",
+  "default_list_price_vnd": 38000,
+  "description": "Cơm tấm với đùi gà nướng sả ớt cay",
+  "is_spicy": true,
+  "is_vegetarian": false,
+  "item_id": "I0104",
+  "merchant_id": "M01",
+  "name": "Cơm tấm gà nướng sả ớt",
+  "tags": [
+   "cơm",
+   "gà",
+   "nướng",
+   "cay"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 5800,
+  "category": "com",
+  "default_list_price_vnd": 10000,
+  "description": "Canh rau củ nấu xương thanh mát",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0105",
+  "merchant_id": "M01",
+  "name": "Canh rau củ",
+  "tags": [
+   "canh",
+   "rau"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 37600,
+  "category": "bun_pho",
+  "default_list_price_vnd": 45000,
+  "description": "Phở bò tái, nước dùng xương hầm 8 tiếng",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0201",
+  "merchant_id": "M02",
+  "name": "Phở bò tái",
+  "tags": [
+   "phở",
+   "bò",
+   "nước"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 24650,
+  "category": "bun_pho",
+  "default_list_price_vnd": 40000,
+  "description": "Phở gà ta xé, hành lá",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0202",
+  "merchant_id": "M02",
+  "name": "Phở gà",
+  "tags": [
+   "phở",
+   "gà",
+   "nước"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 32400,
+  "category": "bun_pho",
+  "default_list_price_vnd": 40000,
+  "description": "Phở bò viên dai giòn",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0203",
+  "merchant_id": "M02",
+  "name": "Phở bò viên",
+  "tags": [
+   "phở",
+   "bò viên",
+   "nước"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 15350,
+  "category": "bun_pho",
+  "default_list_price_vnd": 35000,
+  "description": "Phở chay nước dùng rau củ và nấm",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0204",
+  "merchant_id": "M02",
+  "name": "Phở chay nấm",
+  "tags": [
+   "phở",
+   "chay",
+   "nấm"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_phong"
+  ],
+  "bom_cost_ref_vnd": 40200,
+  "category": "bun_pho",
+  "default_list_price_vnd": 48000,
+  "description": "Phở bò tái với sa tế cay",
+  "is_spicy": true,
+  "is_vegetarian": false,
+  "item_id": "I0205",
+  "merchant_id": "M02",
+  "name": "Phở bò sa tế",
+  "tags": [
+   "phở",
+   "bò",
+   "cay",
+   "sa tế"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 25560,
+  "category": "com",
+  "default_list_price_vnd": 38000,
+  "description": "Đùi gà chiên xối mỡ giòn, cơm chiên",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0301",
+  "merchant_id": "M03",
+  "name": "Cơm gà xối mỡ",
+  "tags": [
+   "cơm",
+   "gà",
+   "chiên",
+   "giòn"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 22110,
+  "category": "com",
+  "default_list_price_vnd": 35000,
+  "description": "Gà luộc lá chanh, cơm nấu nước gà",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0302",
+  "merchant_id": "M03",
+  "name": "Cơm gà luộc",
+  "tags": [
+   "cơm",
+   "gà",
+   "luộc",
+   "thanh"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_nanh"
+  ],
+  "bom_cost_ref_vnd": 24860,
+  "category": "com",
+  "default_list_price_vnd": 40000,
+  "description": "Gà chiên sốt cay Hàn Quốc",
+  "is_spicy": true,
+  "is_vegetarian": false,
+  "item_id": "I0303",
+  "merchant_id": "M03",
+  "name": "Cơm gà sốt cay",
+  "tags": [
+   "cơm",
+   "gà",
+   "cay",
+   "sốt"
+  ]
+ },
+ {
+  "allergens": [
+   "trung"
+  ],
+  "bom_cost_ref_vnd": 17140,
+  "category": "com",
+  "default_list_price_vnd": 32000,
+  "description": "Cơm chiên trứng lạp xưởng",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0304",
+  "merchant_id": "M03",
+  "name": "Cơm chiên trứng",
+  "tags": [
+   "cơm",
+   "chiên",
+   "trứng",
+   "lạp xưởng"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 17300,
+  "category": "com",
+  "default_list_price_vnd": 35000,
+  "description": "Gà xé trộn rau răm, hành phi",
+  "is_spicy": null,
+  "is_vegetarian": false,
+  "item_id": "I0305",
+  "merchant_id": "M03",
+  "name": "Gà xé phay",
+  "tags": [
+   "gà",
+   "gỏi",
+   "rau"
+  ]
+ },
+ {
+  "allergens": [
+   "gluten"
+  ],
+  "bom_cost_ref_vnd": 13700,
+  "category": "banh_mi",
+  "default_list_price_vnd": 25000,
+  "description": "Bánh mì pa tê, chả lụa, thịt nguội, dưa leo",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0401",
+  "merchant_id": "M04",
+  "name": "Bánh mì thịt chả",
+  "tags": [
+   "bánh mì",
+   "chả",
+   "pa tê"
+  ]
+ },
+ {
+  "allergens": [
+   "gluten",
+   "trung"
+  ],
+  "bom_cost_ref_vnd": 10500,
+  "category": "banh_mi",
+  "default_list_price_vnd": 20000,
+  "description": "Bánh mì hai trứng ốp la",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0402",
+  "merchant_id": "M04",
+  "name": "Bánh mì trứng ốp la",
+  "tags": [
+   "bánh mì",
+   "trứng"
+  ]
+ },
+ {
+  "allergens": [
+   "gluten"
+  ],
+  "bom_cost_ref_vnd": 13175,
+  "category": "banh_mi",
+  "default_list_price_vnd": 25000,
+  "description": "Bánh mì xíu mại sốt cà",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0403",
+  "merchant_id": "M04",
+  "name": "Bánh mì xíu mại",
+  "tags": [
+   "bánh mì",
+   "xíu mại",
+   "thịt"
+  ]
+ },
+ {
+  "allergens": [
+   "gluten",
+   "sua"
+  ],
+  "bom_cost_ref_vnd": 10150,
+  "category": "banh_mi",
+  "default_list_price_vnd": 25000,
+  "description": "Bánh mì gà xé sốt bơ",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0404",
+  "merchant_id": "M04",
+  "name": "Bánh mì gà xé",
+  "tags": [
+   "bánh mì",
+   "gà"
+  ]
+ },
+ {
+  "allergens": [
+   "gluten",
+   "dau_nanh"
+  ],
+  "bom_cost_ref_vnd": 8000,
+  "category": "banh_mi",
+  "default_list_price_vnd": 20000,
+  "description": "Bánh mì đậu hũ, nấm xào",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0405",
+  "merchant_id": "M04",
+  "name": "Bánh mì chay",
+  "tags": [
+   "bánh mì",
+   "chay",
+   "đậu hũ"
+  ]
+ },
+ {
+  "allergens": [
+   "trung"
+  ],
+  "bom_cost_ref_vnd": 20620,
+  "category": "xoi",
+  "default_list_price_vnd": 25000,
+  "description": "Xôi lạp xưởng, chả lụa, trứng cút, hành phi",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0501",
+  "merchant_id": "M05",
+  "name": "Xôi mặn đầy đủ",
+  "tags": [
+   "xôi",
+   "lạp xưởng",
+   "chả"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 12720,
+  "category": "xoi",
+  "default_list_price_vnd": 25000,
+  "description": "Xôi nếp với gà xé, mỡ hành",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0502",
+  "merchant_id": "M05",
+  "name": "Xôi gà",
+  "tags": [
+   "xôi",
+   "gà"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_phong"
+  ],
+  "bom_cost_ref_vnd": 7220,
+  "category": "xoi",
+  "default_list_price_vnd": 15000,
+  "description": "Xôi đậu phộng muối mè",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0503",
+  "merchant_id": "M05",
+  "name": "Xôi đậu phộng",
+  "tags": [
+   "xôi",
+   "đậu phộng",
+   "chay"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 5720,
+  "category": "xoi",
+  "default_list_price_vnd": 15000,
+  "description": "Xôi xéo đậu xanh, hành phi",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0504",
+  "merchant_id": "M05",
+  "name": "Xôi xéo",
+  "tags": [
+   "xôi",
+   "chay"
+  ]
+ },
+ {
+  "allergens": [
+   "trung"
+  ],
+  "bom_cost_ref_vnd": 19820,
+  "category": "xoi",
+  "default_list_price_vnd": 30000,
+  "description": "Xôi với thịt kho trứng",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0505",
+  "merchant_id": "M05",
+  "name": "Xôi thịt kho trứng",
+  "tags": [
+   "xôi",
+   "thịt kho",
+   "trứng"
+  ]
+ },
+ {
+  "allergens": [
+   "hai_san"
+  ],
+  "bom_cost_ref_vnd": 38900,
+  "category": "bun_pho",
+  "default_list_price_vnd": 50000,
+  "description": "Bún bò Huế giò heo, chả cua, sa tế",
+  "is_spicy": true,
+  "is_vegetarian": false,
+  "item_id": "I0601",
+  "merchant_id": "M06",
+  "name": "Bún bò Huế đặc biệt",
+  "tags": [
+   "bún",
+   "bò",
+   "cay",
+   "nước"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 33700,
+  "category": "bun_pho",
+  "default_list_price_vnd": 40000,
+  "description": "Bún bò Huế nạm, ít cay",
+  "is_spicy": null,
+  "is_vegetarian": false,
+  "item_id": "I0602",
+  "merchant_id": "M06",
+  "name": "Bún bò Huế thường",
+  "tags": [
+   "bún",
+   "bò",
+   "nước"
+  ]
+ },
+ {
+  "allergens": [
+   "hai_san"
+  ],
+  "bom_cost_ref_vnd": 14650,
+  "category": "bun_pho",
+  "default_list_price_vnd": 38000,
+  "description": "Bún riêu cua đồng, đậu hũ chiên",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0603",
+  "merchant_id": "M06",
+  "name": "Bún riêu cua",
+  "tags": [
+   "bún",
+   "riêu",
+   "cua",
+   "nước"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_phong"
+  ],
+  "bom_cost_ref_vnd": 23250,
+  "category": "bun_pho",
+  "default_list_price_vnd": 40000,
+  "description": "Bún thịt nướng chả giò, nước mắm chua ngọt",
+  "is_spicy": false,
+  "is_vegetarian": false,
+  "item_id": "I0604",
+  "merchant_id": "M06",
+  "name": "Bún thịt nướng",
+  "tags": [
+   "bún",
+   "thịt",
+   "nướng",
+   "khô"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_nanh"
+  ],
+  "bom_cost_ref_vnd": 12200,
+  "category": "bun_pho",
+  "default_list_price_vnd": 32000,
+  "description": "Bún chay nấm, đậu hũ, nước dùng rau củ",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0605",
+  "merchant_id": "M06",
+  "name": "Bún chay",
+  "tags": [
+   "bún",
+   "chay",
+   "nấm"
+  ]
+ },
+ {
+  "allergens": [
+   "sua"
+  ],
+  "bom_cost_ref_vnd": 8640,
+  "category": "do_uong",
+  "default_list_price_vnd": 30000,
+  "description": "Trà sữa truyền thống với trân châu đen",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0701",
+  "merchant_id": "M07",
+  "name": "Trà sữa trân châu",
+  "tags": [
+   "trà sữa",
+   "trân châu",
+   "uống"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 2350,
+  "category": "do_uong",
+  "default_list_price_vnd": 28000,
+  "description": "Trà đào cam sả mát lạnh",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0702",
+  "merchant_id": "M07",
+  "name": "Trà đào cam sả",
+  "tags": [
+   "trà",
+   "đào",
+   "uống"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 1940,
+  "category": "do_uong",
+  "default_list_price_vnd": 15000,
+  "description": "Trà chanh giã tay",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0703",
+  "merchant_id": "M07",
+  "name": "Trà chanh",
+  "tags": [
+   "trà",
+   "chanh",
+   "uống"
+  ]
+ },
+ {
+  "allergens": [
+   "sua"
+  ],
+  "bom_cost_ref_vnd": 9750,
+  "category": "do_uong",
+  "default_list_price_vnd": 32000,
+  "description": "Sữa tươi với trân châu đường đen",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0704",
+  "merchant_id": "M07",
+  "name": "Sữa tươi trân châu đường đen",
+  "tags": [
+   "sữa",
+   "trân châu",
+   "uống"
+  ]
+ },
+ {
+  "allergens": [
+   "sua"
+  ],
+  "bom_cost_ref_vnd": 5200,
+  "category": "do_uong",
+  "default_list_price_vnd": 28000,
+  "description": "Trà sữa ít ngọt cho người ăn kiêng",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0705",
+  "merchant_id": "M07",
+  "name": "Trà sữa không đường",
+  "tags": [
+   "trà sữa",
+   "ít ngọt",
+   "uống"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_nanh"
+  ],
+  "bom_cost_ref_vnd": 12560,
+  "category": "com",
+  "default_list_price_vnd": 30000,
+  "description": "Cơm với đậu hũ, nấm, rau củ xào",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0801",
+  "merchant_id": "M08",
+  "name": "Cơm chay thập cẩm",
+  "tags": [
+   "cơm",
+   "chay",
+   "đậu hũ",
+   "nấm"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_nanh"
+  ],
+  "bom_cost_ref_vnd": 8610,
+  "category": "com",
+  "default_list_price_vnd": 28000,
+  "description": "Đậu hũ chiên sốt cà chua",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0802",
+  "merchant_id": "M08",
+  "name": "Cơm chay đậu hũ sốt cà",
+  "tags": [
+   "cơm",
+   "chay",
+   "đậu hũ"
+  ]
+ },
+ {
+  "allergens": [],
+  "bom_cost_ref_vnd": 13560,
+  "category": "com",
+  "default_list_price_vnd": 30000,
+  "description": "Nấm kho tiêu đậm đà",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0803",
+  "merchant_id": "M08",
+  "name": "Cơm chay nấm kho tiêu",
+  "tags": [
+   "cơm",
+   "chay",
+   "nấm"
+  ]
+ },
+ {
+  "allergens": [
+   "gluten"
+  ],
+  "bom_cost_ref_vnd": 9900,
+  "category": "com",
+  "default_list_price_vnd": 28000,
+  "description": "Mì xào rau củ, nấm",
+  "is_spicy": false,
+  "is_vegetarian": true,
+  "item_id": "I0804",
+  "merchant_id": "M08",
+  "name": "Mì xào chay",
+  "tags": [
+   "mì",
+   "chay",
+   "xào"
+  ]
+ },
+ {
+  "allergens": [
+   "dau_nanh"
+  ],
+  "bom_cost_ref_vnd": 7560,
+  "category": "com",
+  "default_list_price_vnd": 32000,
+  "description": "Đậu hũ Ma Bà cay tê",
+  "is_spicy": true,
+  "is_vegetarian": true,
+  "item_id": "I0805",
+  "merchant_id": "M08",
+  "name": "Cơm chay cay Tứ Xuyên",
+  "tags": [
+   "cơm",
+   "chay",
+   "cay",
+   "đậu hũ"
+  ]
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "aliases": [
+   "gạo",
+   "gao"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G01",
+  "name": "Gạo tẻ",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 22.0,
+  "shelf_life_days": 30,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "sườn",
+   "suon",
+   "sườn heo"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G02",
+  "name": "Sườn heo",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 160.0,
+  "shelf_life_days": 2,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "thịt heo",
+   "thit heo",
+   "nạc vai",
+   "thịt"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G03",
+  "name": "Thịt nạc vai heo",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 140.0,
+  "shelf_life_days": 2,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "gà",
+   "ga",
+   "thịt gà"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G04",
+  "name": "Thịt gà",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 95.0,
+  "shelf_life_days": 2,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "bò",
+   "bo",
+   "thịt bò"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G05",
+  "name": "Thịt bò",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 260.0,
+  "shelf_life_days": 2,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "trứng",
+   "trung",
+   "hột gà"
+  ],
+  "base_unit": "cai",
+  "ingredient_id": "G06",
+  "name": "Trứng gà",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 3500.0,
+  "shelf_life_days": 10,
+  "storage_g_per_unit": 60
+ },
+ {
+  "aliases": [
+   "đậu hũ",
+   "dau hu",
+   "đậu phụ",
+   "tàu hũ"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G07",
+  "name": "Đậu hũ",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 30.0,
+  "shelf_life_days": 2,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "rau",
+   "rau sống",
+   "rau song"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G08",
+  "name": "Rau sống các loại",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 35.0,
+  "shelf_life_days": 1,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "bánh phở",
+   "banh pho"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G09",
+  "name": "Bánh phở",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 25.0,
+  "shelf_life_days": 1,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "bún",
+   "bun"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G10",
+  "name": "Bún tươi",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 20.0,
+  "shelf_life_days": 1,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "bánh mì",
+   "banh mi",
+   "ổ bánh mì"
+  ],
+  "base_unit": "cai",
+  "ingredient_id": "G11",
+  "name": "Bánh mì ổ",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 3000.0,
+  "shelf_life_days": 1,
+  "storage_g_per_unit": 80
+ },
+ {
+  "aliases": [
+   "nếp",
+   "nep",
+   "gạo nếp"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G12",
+  "name": "Gạo nếp",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 32.0,
+  "shelf_life_days": 30,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "xương",
+   "xuong",
+   "xương ống"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G13",
+  "name": "Xương ống heo",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 60.0,
+  "shelf_life_days": 2,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "chả lụa",
+   "cha lua",
+   "giò lụa"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G14",
+  "name": "Chả lụa",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 180.0,
+  "shelf_life_days": 5,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "pa tê",
+   "pate",
+   "pa-tê"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G15",
+  "name": "Pa tê",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 150.0,
+  "shelf_life_days": 5,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "dưa leo",
+   "dua leo",
+   "dưa chuột"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G16",
+  "name": "Dưa leo",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 25.0,
+  "shelf_life_days": 3,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "trà",
+   "tra",
+   "lá trà"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G17",
+  "name": "Lá trà",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 300.0,
+  "shelf_life_days": 60,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "sữa đặc",
+   "sua dac",
+   "sữa"
+  ],
+  "base_unit": "ml",
+  "ingredient_id": "G18",
+  "name": "Sữa đặc",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 70.0,
+  "shelf_life_days": 30,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "trân châu",
+   "tran chau"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G19",
+  "name": "Trân châu",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 60.0,
+  "shelf_life_days": 2,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "đường",
+   "duong"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G20",
+  "name": "Đường",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 22.0,
+  "shelf_life_days": 90,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "tôm",
+   "tom"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G21",
+  "name": "Tôm",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 280.0,
+  "shelf_life_days": 1,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "đậu phộng",
+   "dau phong",
+   "lạc"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G22",
+  "name": "Đậu phộng",
+  "needs_cold": false,
+  "ref_price_per_unit_vnd": 70.0,
+  "shelf_life_days": 30,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "nấm",
+   "nam"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G23",
+  "name": "Nấm",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 80.0,
+  "shelf_life_days": 3,
+  "storage_g_per_unit": 1
+ },
+ {
+  "aliases": [
+   "lạp xưởng",
+   "lap xuong"
+  ],
+  "base_unit": "g",
+  "ingredient_id": "G24",
+  "name": "Lạp xưởng",
+  "needs_cold": true,
+  "ref_price_per_unit_vnd": 220.0,
+  "shelf_life_days": 10,
+  "storage_g_per_unit": 1
+ }
+]

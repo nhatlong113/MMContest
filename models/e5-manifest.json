@@ -1,0 +1,40 @@
+{
+  "repo_id": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "source_files": {
+    "onnx/model.onnx": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665",
+    "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+  },
+  "quantization": {
+    "method": "onnxruntime.quantization.quantize_dynamic",
+    "weight_type": "QUInt8",
+    "per_channel": false,
+    "reduce_range": false
+  },
+  "vocabulary": {
+    "pieces_kept": 93454,
+    "pieces_original": 250002,
+    "charset": "ascii+vietnamese"
+  },
+  "files": {
+    "e5-small-int8.onnx": {
+      "sha256": "26b68b46b792713dc82b8d90a3d6eba460dd3a5437856eb91334e09290a71de2",
+      "bytes": 57973256
+    },
+    "e5-tokenizer.json": {
+      "sha256": "ed6649612d05ec6f4bfe9f5f4f401fd00e8f6d364de083d56ad0428702c41abd",
+      "bytes": 3577465
+    }
+  },
+  "pooling": "mean (attention mask), L2-normalized; prefixes 'query: ' / 'passage: '",
+  "sanity": {
+    "min_cos_fp32_int8": 0.9903,
+    "min_cos_int8_full_vs_pruned": 1.0,
+    "pair_cosines": [
+      0.9124,
+      0.8175,
+      0.9273,
+      0.8341
+    ]
+  }
+}

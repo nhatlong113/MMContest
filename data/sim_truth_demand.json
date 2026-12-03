@@ -1,0 +1,2642 @@
+[
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0101",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0101",
+  "true_demand": 7
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0101",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0101",
+  "true_demand": 7
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0101",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0101",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0101",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0101",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0101",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0101",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0101",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0102",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0102",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0102",
+  "true_demand": 10
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0102",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0102",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0102",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0102",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0102",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0102",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0102",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0102",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0103",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0103",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0103",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0103",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0103",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0103",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0103",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0103",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0103",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0103",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0103",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0104",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0104",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0104",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0104",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0104",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0104",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0104",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0104",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0104",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0104",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0104",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0105",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0105",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0105",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0105",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0201",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0201",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0201",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0201",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0201",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0201",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0201",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0201",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0201",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0201",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0201",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0202",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0202",
+  "true_demand": 8
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0202",
+  "true_demand": 7
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0202",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0202",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0202",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0202",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0202",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0202",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0202",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0202",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0203",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0203",
+  "true_demand": 7
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0203",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0203",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0203",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0203",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0203",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0203",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0203",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0203",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0203",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0204",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0204",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0204",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0204",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0204",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0204",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0204",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0204",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0204",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0204",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0204",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0205",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0205",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0205",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0205",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0205",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0205",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0205",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0205",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0205",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0205",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0205",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0301",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0301",
+  "true_demand": 16
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0301",
+  "true_demand": 11
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0301",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0301",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0301",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0301",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0301",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0301",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0301",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0301",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0302",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0302",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0302",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0302",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0302",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0302",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0302",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0302",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0302",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0302",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0302",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0303",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0303",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0303",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0303",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0303",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0303",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0303",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0303",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0303",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0303",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0303",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0304",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0304",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0304",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0304",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0304",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0304",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0304",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0304",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0304",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0304",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0304",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0305",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0305",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0305",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0305",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0305",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0305",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0305",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0305",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0305",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0305",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0305",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0401",
+  "true_demand": 10
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0401",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0401",
+  "true_demand": 10
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0401",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0401",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0401",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0401",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0401",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0401",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0401",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0401",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0402",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0402",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0402",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0402",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0402",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0402",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0402",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0402",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0402",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0402",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0402",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0403",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0403",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0403",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0403",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0403",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0403",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0403",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0403",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0403",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0403",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0403",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0404",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0404",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0404",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0404",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0404",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0404",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0404",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0404",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0404",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0404",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0404",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0405",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0405",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0405",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0405",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0405",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0405",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0405",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0405",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0405",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0405",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0405",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0501",
+  "true_demand": 9
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0501",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0501",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0501",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0501",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0501",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0501",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0501",
+  "true_demand": 7
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0501",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0501",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0501",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0502",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0502",
+  "true_demand": 8
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0502",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0502",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0502",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0502",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0502",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0502",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0502",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0502",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0502",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0503",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0503",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0503",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0503",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0503",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0503",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0503",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0503",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0503",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0503",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0503",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0504",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0504",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0504",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0504",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0504",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0504",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0504",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0504",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0504",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0504",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0504",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0505",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0505",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0505",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0505",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0505",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0505",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0505",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0505",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0505",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0505",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0505",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0601",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0601",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0601",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0601",
+  "true_demand": 10
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0601",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0601",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0601",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0601",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0601",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0601",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0601",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0602",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0602",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0602",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0602",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0602",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0602",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0602",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0602",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0602",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0602",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0602",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0603",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0603",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0603",
+  "true_demand": 7
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0603",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0603",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0603",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0603",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0603",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0603",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0603",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0603",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0604",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0604",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0604",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0604",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0604",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0604",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0604",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0604",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0604",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0604",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0604",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0605",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0605",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0605",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0605",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0605",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0605",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0605",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0605",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0605",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0605",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0605",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0701",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0701",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0701",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0701",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0701",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0701",
+  "true_demand": 8
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0701",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0701",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0701",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0701",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0701",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0702",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0702",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0702",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0702",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0702",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0702",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0702",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0702",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0702",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0702",
+  "true_demand": 5
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0702",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0703",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0703",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0703",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0703",
+  "true_demand": 8
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0703",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0703",
+  "true_demand": 8
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0703",
+  "true_demand": 11
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0703",
+  "true_demand": 6
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0703",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0703",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0703",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0704",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0704",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0704",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0704",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0704",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0704",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0704",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0704",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0704",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0704",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0704",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0705",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0705",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0705",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0705",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0705",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0705",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0705",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0705",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0705",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0705",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0705",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0801",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0801",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0801",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0801",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0801",
+  "true_demand": 4
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0801",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0801",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0801",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0801",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0801",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0801",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0802",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0802",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0802",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0802",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0802",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0802",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0802",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0802",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0802",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0802",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0802",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0803",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0803",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0803",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0803",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0803",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0803",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0803",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0803",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0803",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0803",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0803",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0804",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0804",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0804",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0804",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0804",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0804",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0804",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0804",
+  "true_demand": 3
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0804",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0804",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0804",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 10,
+  "item_id": "I0805",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 11,
+  "item_id": "I0805",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 12,
+  "item_id": "I0805",
+  "true_demand": 2
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 13,
+  "item_id": "I0805",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 14,
+  "item_id": "I0805",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 15,
+  "item_id": "I0805",
+  "true_demand": 0
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 16,
+  "item_id": "I0805",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 17,
+  "item_id": "I0805",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 18,
+  "item_id": "I0805",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 19,
+  "item_id": "I0805",
+  "true_demand": 1
+ },
+ {
+  "date": "2026-12-10",
+  "hour": 20,
+  "item_id": "I0805",
+  "true_demand": 0
+ }
+]

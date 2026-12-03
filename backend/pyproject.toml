@@ -1,0 +1,53 @@
+[project]
+name = "smartmarket-backend"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.14",
+    "catboost>=1.2.7",
+    "fastapi>=0.115",
+    "google-genai>=1.0",
+    "httpx>=0.28",
+    "numpy>=2.1",
+    "onnxruntime>=1.20",
+    "ortools>=9.11",
+    "psycopg[binary]>=3.2",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.6",
+    "sqlalchemy>=2.0.36,<2.1",
+    "tokenizers>=0.21",
+    "uvicorn[standard]>=0.32",
+]
+
+[dependency-groups]
+dev = [
+    "huggingface-hub>=0.26",
+    "ml-dtypes>=0.7.0",
+    "mypy>=1.13",
+    "onnx>=1.17",
+    "pandas>=2.2",
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["postgres: needs a running PostgreSQL (TEST_PG_URL)", "slow: long-running"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+plugins = []
+files = ["app/domain", "app/ai", "app/services", "app/sim", "app/api"]

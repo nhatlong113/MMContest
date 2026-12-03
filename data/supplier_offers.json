@@ -1,0 +1,338 @@
+[
+ {
+  "available_packs": null,
+  "ingredient_id": "G01",
+  "offer_id": "S02-G01",
+  "pack_size": 10000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G01",
+  "offer_id": "RETAIL-G01",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": 12,
+  "ingredient_id": "G02",
+  "offer_id": "S01-G02",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G02",
+  "offer_id": "RETAIL-G02",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G03",
+  "offer_id": "S01-G03",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G03",
+  "offer_id": "RETAIL-G03",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G04",
+  "offer_id": "S01-G04",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G04",
+  "offer_id": "RETAIL-G04",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": 14,
+  "ingredient_id": "G05",
+  "offer_id": "S01-G05",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G05",
+  "offer_id": "RETAIL-G05",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G06",
+  "offer_id": "S02-G06",
+  "pack_size": 30,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G06",
+  "offer_id": "RETAIL-G06",
+  "pack_size": 1,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G07",
+  "offer_id": "S02-G07",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G07",
+  "offer_id": "RETAIL-G07",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G08",
+  "offer_id": "S02-G08",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G08",
+  "offer_id": "RETAIL-G08",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G09",
+  "offer_id": "S02-G09",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G09",
+  "offer_id": "RETAIL-G09",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G10",
+  "offer_id": "S02-G10",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G10",
+  "offer_id": "RETAIL-G10",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G11",
+  "offer_id": "S02-G11",
+  "pack_size": 30,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G11",
+  "offer_id": "RETAIL-G11",
+  "pack_size": 1,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G12",
+  "offer_id": "S02-G12",
+  "pack_size": 10000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G12",
+  "offer_id": "RETAIL-G12",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G13",
+  "offer_id": "S01-G13",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G13",
+  "offer_id": "RETAIL-G13",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G14",
+  "offer_id": "S01-G14",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G14",
+  "offer_id": "RETAIL-G14",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G15",
+  "offer_id": "S01-G15",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G15",
+  "offer_id": "RETAIL-G15",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G16",
+  "offer_id": "S02-G16",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G16",
+  "offer_id": "RETAIL-G16",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G17",
+  "offer_id": "S02-G17",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G17",
+  "offer_id": "RETAIL-G17",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G18",
+  "offer_id": "S02-G18",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G18",
+  "offer_id": "RETAIL-G18",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G19",
+  "offer_id": "S02-G19",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G19",
+  "offer_id": "RETAIL-G19",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G20",
+  "offer_id": "S02-G20",
+  "pack_size": 10000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G20",
+  "offer_id": "RETAIL-G20",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G21",
+  "offer_id": "S01-G21",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G21",
+  "offer_id": "RETAIL-G21",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G22",
+  "offer_id": "S02-G22",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G22",
+  "offer_id": "RETAIL-G22",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G23",
+  "offer_id": "S02-G23",
+  "pack_size": 1000,
+  "supplier_id": "S02"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G23",
+  "offer_id": "RETAIL-G23",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G24",
+  "offer_id": "S01-G24",
+  "pack_size": 1000,
+  "supplier_id": "S01"
+ },
+ {
+  "available_packs": null,
+  "ingredient_id": "G24",
+  "offer_id": "RETAIL-G24",
+  "pack_size": 100,
+  "supplier_id": "RETAIL"
+ }
+]
